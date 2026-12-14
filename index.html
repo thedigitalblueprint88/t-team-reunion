@@ -1,0 +1,1441 @@
+<!DOCTYPE html>
+<html lang="en" class="intro-open sk-ac">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>The T-Team Reunion</title>
+<meta name="robots" content="noindex,nofollow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="The T-Team Reunion">
+<meta property="og:description" content="Eight days in Dubai, 25 December 2026 to 1 January 2027.">
+<meta property="og:image" content="https://thedigitalblueprint88.github.io/t-team-reunion/thumb.jpg">
+<meta property="og:url" content="https://thedigitalblueprint88.github.io/t-team-reunion/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="description" content="The T-Team reunion in Dubai, 25 December 2026 to 1 January 2027: the full plan, day by day, on a map and in film.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/maplibre-gl@4.7.1/dist/maplibre-gl.css">
+<link rel="preload" as="image" href="p/h-palm.webp">
+<style>
+/* Shared base for the three designs. Each skin sets the tokens below and adds its own look. */
+:root{--bg:#06070b;--bg2:#0c0e14;--ink:#f4efe7;--mut:rgba(244,239,231,.68);--line:rgba(255,255,255,.14);--acc:#ffb45e;--acc-ink:#1a1004;--glass:rgba(12,14,20,.5);--card:rgba(14,16,22,.62);
+  --tf:#ffb45e;--kkb:#8fd3c9;--f:"Archivo",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--r:20px;--hdr:64px;color-scheme:dark;
+  padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:calc(var(--hdr) + 8px);-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--f);overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+button{font:inherit;color:inherit}
+h1,h2,h3,h4{margin:0;text-wrap:balance;letter-spacing:-.012em}
+p{margin:0}
+[hidden]{display:none!important}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(5vw,16px)}
+html.intro-open body{overflow:hidden}
+html.intro-open .hdr{opacity:0}
+
+/* ---------- header ---------- */
+.hdr{position:fixed;z-index:40;inset:0 0 auto 0;padding-top:env(safe-area-inset-top,0px);transition:opacity .6s ease,background .4s ease}
+.hdr-in{display:flex;align-items:center;gap:14px;height:var(--hdr);padding:0 max(3vw,14px);max-width:1720px;margin:0 auto}
+.brand{display:flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none;font-weight:650;font-size:14px;white-space:nowrap;flex:none}
+.brand i{display:grid;place-items:center;width:32px;height:32px;border-radius:10px;background:var(--acc);color:var(--acc-ink);font:800 17px/1 var(--f);font-style:normal;flex:none}
+.brand small{display:block;font-weight:500;color:var(--mut);font-size:12px}
+.clock{display:flex;align-items:center;gap:10px;padding:7px 12px;border-radius:999px;background:var(--glass);border:1px solid var(--line);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);white-space:nowrap;flex:none;font-size:12px;color:var(--mut)}
+.ck-v{display:flex;gap:6px;color:var(--ink)}
+.ck-u{display:flex;align-items:baseline;gap:1px}
+.ck-u b{font:700 15px/1 var(--f);font-variant-numeric:tabular-nums;display:inline-block}
+.ck-u i{font-style:normal;font-size:10.5px;color:var(--mut)}
+.ck-u b.tk{animation:tk .32s cubic-bezier(.2,.8,.2,1)}
+@keyframes tk{from{transform:translateY(-22%);opacity:.5}to{transform:none;opacity:1}}
+.ck-text{font-weight:650;font-size:13px}
+.dnav{display:flex;gap:2px;margin-left:auto}
+.dnav button{display:flex;flex-direction:column;align-items:center;gap:1px;min-width:38px;padding:6px 6px;border:0;border-radius:10px;background:none;cursor:pointer;color:var(--mut)}
+.dnav button b{font:700 13px/1 var(--f);font-variant-numeric:tabular-nums}
+.dnav button small{font-size:10px;line-height:1}
+.dnav button[aria-current=true]{background:var(--ink);color:var(--bg)}
+.who{display:flex;align-items:center;gap:8px;padding:5px 6px 5px 12px;border-radius:999px;background:var(--glass);border:1px solid var(--line);font-size:12.5px;color:var(--mut);white-space:nowrap;flex:0 1 auto;min-width:0;-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+.who-dot{width:8px;height:8px;border-radius:50%;background:var(--c);flex:none;box-shadow:0 0 0 3px color-mix(in srgb,var(--c) 30%,transparent)}
+.who-t{overflow:hidden;text-overflow:ellipsis;min-width:0}.who-t b{color:var(--ink);font-weight:650}
+.who-sw{border:0;border-radius:999px;padding:6px 10px;background:rgba(255,255,255,.1);cursor:pointer;font-size:12px;font-weight:600;flex:none}
+.btn-play{flex:none;border:0;border-radius:999px;padding:10px 16px;background:var(--ink);color:var(--bg);font-weight:700;font-size:13px;cursor:pointer;white-space:nowrap}
+html.playing .btn-play{background:var(--acc);color:var(--acc-ink)}
+@media (max-width:1380px){.dnav{display:none}.who{margin-left:auto}}
+@media (max-width:860px){.btn-play{display:none}.brand>span{display:none}}
+@media (max-width:560px){.who-t{display:none}.who{padding:5px}.clock{padding:6px 10px;gap:6px}.ck-l{display:none}}
+
+/* ---------- shared bits ---------- */
+.pay{display:inline-flex;align-items:center;gap:7px;padding:6px 11px;border-radius:999px;font:650 12.5px/1.15 var(--f);border:1px solid}
+.pay::before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor;flex:none}
+.pay-tf{color:var(--tf);background:color-mix(in srgb,var(--tf) 14%,transparent);border-color:color-mix(in srgb,var(--tf) 40%,transparent)}
+.pay-kkb{color:var(--kkb);background:color-mix(in srgb,var(--kkb) 13%,transparent);border-color:color-mix(in srgb,var(--kkb) 38%,transparent)}
+.fact{display:inline-flex;padding:5px 10px;border-radius:999px;font-size:12.5px;background:rgba(255,255,255,.08);color:var(--ink);border:1px solid var(--line)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.tba{display:inline-flex;padding:5px 10px;border-radius:999px;font-size:12.5px;font-weight:650;background:var(--ink);color:var(--bg)}
+.sec-k{font-weight:650;font-size:14px;color:var(--acc);margin-bottom:10px}
+.btn{display:inline-flex;align-items:center;gap:9px;min-height:46px;padding:0 20px;border-radius:999px;border:1px solid var(--line);background:var(--glass);color:var(--ink);font-weight:650;font-size:14.5px;cursor:pointer;text-decoration:none;-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+.btn.solid{background:var(--ink);color:var(--bg);border-color:transparent}
+
+/* arrivals */
+.arr{display:grid;gap:10px}
+.arr-r{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:18px;padding:18px 22px;border-radius:var(--r);background:var(--card);border:1px solid var(--line)}
+.arr-time{font:800 clamp(28px,3.4vw,44px)/1 var(--f);font-stretch:112%;font-variant-numeric:tabular-nums}
+.arr-who b{display:block;font-size:17px}.arr-who small{color:var(--mut);font-size:13px}
+.arr-s{font-size:12.5px;font-weight:650;padding:6px 10px;border-radius:999px;background:rgba(255,255,255,.08);white-space:nowrap}
+@media (max-width:560px){.arr-r{grid-template-columns:1fr auto;gap:6px 12px}.arr-who{grid-column:1/-1;grid-row:2}}
+
+/* essentials + pack */
+.ess-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.ess{padding:22px;border-radius:var(--r);background:var(--card);border:1px solid var(--line)}
+.ess .k{font-size:13px;color:var(--mut);margin-bottom:6px}
+.ess .v{font:800 30px/1.05 var(--f);font-stretch:112%;margin-bottom:10px}
+.ess .v.pays{display:flex;flex-direction:column;align-items:flex-start;gap:6px;font-size:inherit}
+.ess p:last-child{color:var(--mut);font-size:14px}
+.clk{display:flex;gap:18px;margin-bottom:10px}.clk b{display:block;font:800 24px/1.1 var(--f);font-variant-numeric:tabular-nums}.clk span{font-size:12px;color:var(--mut)}
+@media (max-width:980px){.ess-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:520px){.ess-grid{grid-template-columns:1fr}}
+.pack{margin-top:14px;padding:24px;border-radius:var(--r);background:var(--card);border:1px solid var(--line)}
+.pack-hd{display:flex;align-items:center;gap:16px;margin-bottom:16px}
+.pack-hd svg{width:58px;height:58px;flex:none}
+.ring-bg{fill:none;stroke:rgba(255,255,255,.12);stroke-width:12}.ring-fg{fill:none;stroke:var(--acc);stroke-width:12;stroke-linecap:round;transition:stroke-dashoffset .6s ease}
+.pack-hd h3{font-size:22px}.pack-hd p{color:var(--mut);font-size:14px}
+.pack-l{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 16px}
+.pack-l label{display:flex;align-items:center;gap:12px;padding:10px 8px;border-radius:12px;cursor:pointer;min-height:44px}
+.pack-l label:hover{background:rgba(255,255,255,.04)}
+.pack-l input{position:absolute;opacity:0;pointer-events:none}
+.pack-l .box{width:22px;height:22px;border-radius:7px;border:1.6px solid var(--line);flex:none;display:grid;place-items:center;transition:background .2s,border-color .2s}
+.pack-l input:checked+.box{background:var(--acc);border-color:var(--acc)}
+.pack-l input:checked+.box::after{content:"";width:6px;height:11px;border:solid var(--acc-ink);border-width:0 2px 2px 0;transform:translateY(-1px) rotate(45deg)}
+.pack-l input:focus-visible+.box{outline:2px solid var(--acc);outline-offset:2px}
+.pack-l b{display:block;font-size:14.5px;font-weight:650}.pack-l small{color:var(--mut);font-size:12.5px}
+@media (max-width:640px){.pack-l{grid-template-columns:1fr}}
+
+/* footer */
+.foot{padding:56px 0 calc(96px + env(safe-area-inset-bottom,0px));border-top:1px solid var(--line)}
+.foot-in{max-width:1240px;margin:0 auto;padding:0 max(5vw,16px)}
+.foot-top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px;margin-bottom:24px}
+.foot-bot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 24px;color:var(--mut);font-size:13.5px}
+.foot-act{display:flex;gap:16px}
+.lnk{border:0;background:none;padding:6px 0;color:var(--ink);text-decoration:underline;text-underline-offset:3px;cursor:pointer;font-size:13.5px}
+.credits{margin-top:18px;color:var(--mut);font-size:12px;line-height:1.6}
+
+/* play mode */
+.player{position:fixed;z-index:45;left:50%;bottom:max(16px,env(safe-area-inset-bottom,0px));transform:translateX(-50%);display:flex;align-items:center;gap:12px;padding:8px 8px 8px 16px;border-radius:999px;background:rgba(14,15,22,.82);border:1px solid var(--line);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);box-shadow:0 20px 50px -20px #000;max-width:calc(100vw - 32px)}
+.pl-dot{width:8px;height:8px;border-radius:50%;background:var(--acc);animation:pl 1.2s ease-in-out infinite;flex:none}
+@keyframes pl{50%{opacity:.25}}
+.pl-t{font-size:13px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.pl-x{border:0;border-radius:999px;padding:9px 14px;background:var(--ink);color:var(--bg);font-weight:700;font-size:12.5px;cursor:pointer;flex:none}
+
+/* ---------- intro shell ---------- */
+.intro{position:fixed;inset:0;z-index:60;background:var(--bg);overflow:hidden auto;transition:opacity .9s ease,visibility .9s}
+.intro.out{opacity:0;visibility:hidden}
+.in-bar{position:fixed;z-index:5;inset:0 0 auto 0;display:flex;align-items:center;gap:16px;padding:calc(14px + env(safe-area-inset-top,0px)) max(3vw,14px) 14px}
+.in-prog{display:flex;gap:6px;list-style:none;margin:0 auto;padding:0}
+.in-prog li{width:clamp(36px,7vw,90px);font-size:11px;color:var(--mut)}
+.in-prog li::before{content:"";display:block;height:3px;border-radius:2px;background:rgba(255,255,255,.18);margin-bottom:6px}
+.in-prog li.done::before,.in-prog li.on::before{background:var(--ink)}
+.in-prog li.on{color:var(--ink)}
+.in-prog:empty,.intro:not(:has(.ist)) .in-prog{visibility:hidden}
+.in-skip{border:1px solid var(--line);border-radius:999px;padding:9px 14px;background:var(--glass);cursor:pointer;font-size:12.5px;font-weight:650;white-space:nowrap}
+.in-next{position:fixed;z-index:5;right:max(3vw,14px);bottom:calc(18px + env(safe-area-inset-bottom,0px));border:0;border-radius:999px;padding:12px 20px;background:var(--ink);color:var(--bg);font-weight:700;cursor:pointer}
+.in-stage{position:relative;min-height:100%}
+@media (max-width:640px){.in-prog li span{display:none}.in-prog li{width:28px}}
+
+/* stage backgrounds */
+.intro .in-bg{position:fixed;inset:-3%;background-size:cover;background-position:center}
+.intro .in-shade{position:fixed;inset:0;background:radial-gradient(120% 90% at 50% 45%,rgba(5,6,10,.3),rgba(5,6,10,.82)),linear-gradient(180deg,rgba(5,6,10,.55),rgba(5,6,10,.15) 40%,rgba(5,6,10,.8))}
+.in-c{position:relative;z-index:2;min-height:100svh;display:flex;align-items:center;justify-content:center;padding:96px max(4vw,16px) 96px}
+.ist{opacity:0;transition:opacity .9s ease}.ist.in{opacity:1}
+
+/* picker */
+.pk{position:relative;z-index:2;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:96px max(4vw,16px) 48px;text-align:center}
+.pk-kick{font-size:13px;font-weight:650;color:var(--acc);margin-bottom:14px}
+.pk-h{font:800 clamp(44px,8vw,112px)/.95 var(--f);font-stretch:118%}
+.pk-sub{color:var(--mut);margin:16px 0 32px;font-size:clamp(15px,1.4vw,18px)}
+.pk-back{margin-top:22px;color:var(--mut);font-size:13.5px}.pk-back b{color:var(--ink)}
+.bps{display:grid;grid-template-columns:repeat(2,minmax(0,440px));gap:18px;justify-content:center;width:100%}
+@media (max-width:860px){.bps{grid-template-columns:minmax(0,460px)}}
+.bp{display:flex;text-align:left;border:0;padding:0;border-radius:22px;cursor:pointer;background:none;transition:transform .5s cubic-bezier(.16,1,.3,1);animation:bpIn 1s cubic-bezier(.16,1,.3,1) both}
+.bp:nth-child(2){animation-delay:.12s}
+@keyframes bpIn{from{opacity:0;transform:translateY(40px) rotate(-1.5deg)}}
+.bp:hover{transform:translateY(-6px)}
+.bp-main{flex:1;display:flex;flex-direction:column;gap:12px;padding:20px 22px;border-radius:22px 6px 6px 22px;background:#f6f1e8;color:#16130f}
+.bp-top{display:flex;justify-content:space-between;font-size:11px;font-weight:700;color:#7d7264}
+.bp-name{font:800 22px/1.05 var(--f);font-stretch:112%}
+.bp-av{display:flex;align-items:center;gap:0}.bp-av i{display:grid;place-items:center;width:26px;height:26px;margin-left:-5px;border-radius:50%;border:2px solid #f6f1e8;background:var(--c);color:#fff;font:800 11px/1 var(--f);font-style:normal}.bp-av i:first-child{margin-left:0}
+.bp-av small{margin-left:10px;color:#7d7264;font-size:12.5px}
+.bp-rt{display:flex;align-items:center;gap:12px}.bp-rt b{display:block;font:800 26px/1 var(--f)}.bp-rt small{font-size:11px;color:#7d7264}
+.bp-line{flex:1;height:1px;background:repeating-linear-gradient(90deg,#b9ae9f 0 4px,transparent 4px 8px);position:relative}
+.bp-line svg{position:absolute;left:50%;top:50%;width:20px;height:20px;transform:translate(-50%,-50%) rotate(90deg);color:#16130f;background:#f6f1e8}
+.bp-cta{margin-top:4px;display:flex;justify-content:center;gap:8px;padding:12px;border-radius:12px;background:#16130f;color:#fff;font-weight:700;font-size:14px}
+.bp-stub{width:118px;display:flex;flex-direction:column;justify-content:space-between;gap:10px;padding:20px 16px;border-radius:6px 22px 22px 6px;background:var(--c);color:#fff;border-left:2px dashed rgba(255,255,255,.5)}
+.bp-stub small{display:block;font-size:10.5px;opacity:.8}.bp-stub b{font:800 17px/1.1 var(--f)}
+.bp-bar{height:34px;background:repeating-linear-gradient(90deg,#fff 0 2px,transparent 2px 4px,#fff 4px 5px,transparent 5px 8px);opacity:.75;border-radius:2px}
+@media (max-width:420px){.bp-stub{width:92px;padding:16px 12px}.bp-name{font-size:19px}.bp-rt b{font-size:22px}}
+
+/* manifest + seat map */
+.mf{width:min(860px,100%);padding:26px;border-radius:24px;background:rgba(10,11,16,.72);border:1px solid var(--line);-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px);box-shadow:0 50px 100px -40px #000}
+.mf-k{font-size:13px;font-weight:650;color:var(--acc)}
+.mf h2{font:800 clamp(26px,3.4vw,40px)/1.05 var(--f);font-stretch:115%;margin:6px 0}
+.mf-rt{display:flex;align-items:center;gap:8px;color:var(--mut);font-size:14px}.mf-rt svg{width:16px;height:16px;transform:rotate(90deg);color:var(--ink)}
+.mf-body{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:24px;margin-top:20px;align-items:start}
+@media (max-width:700px){.mf-body{grid-template-columns:1fr}.mf{padding:20px}}
+.mf-l{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.mf-l li{display:grid;grid-template-columns:52px minmax(0,1fr) auto;align-items:center;gap:12px;padding:9px 12px;border-radius:12px;background:rgba(255,255,255,.05);opacity:0;transform:translateX(-14px)}
+.ist.in .mf-l li{animation:mfIn .6s cubic-bezier(.16,1,.3,1) forwards;animation-delay:calc(.35s + var(--n) * .16s)}
+@keyframes mfIn{to{opacity:1;transform:none}}
+.mf-s{font:800 14px/1 var(--f);color:var(--acc);font-variant-numeric:tabular-nums}
+.mf-l b{font-weight:650}.mf-l small{color:var(--mut);font-size:12px}
+.sm{display:grid;gap:6px;padding:16px;border-radius:16px;background:rgba(255,255,255,.04);border:1px solid var(--line)}
+.sm-r{display:grid;grid-template-columns:24px repeat(7,minmax(0,1fr));gap:5px;align-items:center}
+.sm-n{font-size:11px;color:var(--mut)}
+.sm-s{aspect-ratio:1/1.1;border-radius:7px 7px 4px 4px;background:rgba(255,255,255,.08);display:grid;place-items:center;font:800 12px/1 var(--f)}
+.sm-s.on{background:var(--acc);color:var(--acc-ink);transform:scale(.6);opacity:0}
+.ist.in .sm-s.on{animation:seat .5s cubic-bezier(.2,1.4,.4,1) forwards;animation-delay:calc(.6s + var(--d) * .16s)}
+@keyframes seat{to{transform:none;opacity:1}}
+
+/* flight bar */
+.fl{width:min(760px,100%);text-align:center}
+.fl-k{font-size:13px;font-weight:650;color:var(--acc)}
+.fl h2{font:800 clamp(34px,5vw,64px)/1 var(--f);font-stretch:118%;margin:8px 0 28px}
+.fl-row{display:flex;align-items:center;gap:16px;text-align:left}
+.fl-row b{display:block;font:800 30px/1 var(--f)}.fl-row small{color:var(--mut);font-size:12px}
+.fl-track{flex:1;position:relative;height:2px;background:rgba(255,255,255,.22);border-radius:2px}
+.fl-fill{position:absolute;inset:0 auto 0 0;width:0;background:var(--acc);border-radius:2px}
+.fl-plane{position:absolute;top:50%;left:0;width:30px;height:30px;transform:translate(-50%,-50%) rotate(90deg);color:var(--ink)}
+.fl-plane svg{width:100%;height:100%}
+.ist.in .fl-fill{animation:flw var(--fl,5.4s) cubic-bezier(.45,.05,.35,1) forwards}
+.ist.in .fl-plane{animation:flp var(--fl,5.4s) cubic-bezier(.45,.05,.35,1) forwards}
+@keyframes flw{to{width:100%}}@keyframes flp{to{left:100%}}
+.fl-km{margin-top:22px;color:var(--mut)}.fl-km b{color:var(--ink);font-variant-numeric:tabular-nums}
+
+/* welcome */
+.wl{text-align:center}
+.wl-k{font-size:14px;font-weight:650;color:var(--acc)}
+.wl h1{font:800 clamp(48px,9vw,140px)/.95 var(--f);font-stretch:120%;margin:12px 0}
+.wl-n{font-size:clamp(18px,2vw,24px);color:var(--mut)}
+.ist .wl>*{opacity:0;transform:translateY(24px)}
+.ist.in .wl>*{animation:mfIn 1s cubic-bezier(.16,1,.3,1) forwards}
+.ist.in .wl>*:nth-child(2){animation-delay:.15s}.ist.in .wl>*:nth-child(3){animation-delay:.3s}
+
+/* ---------- map ---------- */
+.maplibregl-map{font:inherit}
+.mk{display:flex;align-items:center;gap:6px;pointer-events:none;opacity:0;transition:opacity .5s ease}
+.mk.on{opacity:1}
+.mk i{width:12px;height:12px;border-radius:50%;background:var(--acc);border:2px solid #fff;box-shadow:0 0 0 5px color-mix(in srgb,var(--acc) 30%,transparent);flex:none}
+.mk span{font:650 12px/1 var(--f);color:#fff;padding:5px 8px;border-radius:8px;background:rgba(10,12,18,.72);white-space:nowrap;opacity:0;transition:opacity .4s}
+.mk.hi span{opacity:1}.mk.hi i{transform:scale(1.35);transition:transform .4s}
+.pc{animation:pcIn .8s cubic-bezier(.2,1.3,.4,1) both;transform-origin:50% 100%;pointer-events:none}
+@keyframes pcIn{from{opacity:0;transform:translateY(20px) scale(.7)}}
+.pc figure{margin:0;position:relative;width:210px;padding:7px 7px 9px;border-radius:16px;background:rgba(14,15,22,.86);border:1px solid var(--line);box-shadow:0 30px 60px -20px #000}
+.pc img{width:100%;height:132px;object-fit:cover;border-radius:10px}
+.pc img.pc-1{position:absolute;right:-26px;top:-20px;width:96px;height:72px;border:3px solid rgba(14,15,22,.9);border-radius:12px;transform:rotate(5deg);box-shadow:0 14px 30px -10px #000}
+.pc figcaption{font:650 13px/1.25 var(--f);padding:8px 4px 0;color:#fff}
+@media (max-width:640px){.pc figure{width:160px}.pc img{height:96px}.pc img.pc-1{width:70px;height:54px;right:-14px}}
+.map-fb svg{width:100%;height:100%;display:block}
+.map-fb .fb-d,.map-fb .fb-p{transition:opacity .5s}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important;scroll-behavior:auto!important}}
+.dnav button{min-width:46px;padding:6px 7px}
+.dnav button b{white-space:nowrap}
+
+/* VOICE: a family trip told like a travel film, warm and grown-up, with every detail kept
+   IDEA: one 3D map of the UAE carries you between stops; at each stop the map opens like an iris into real HD footage
+   PICTURE: full-bleed Artlist footage and HD photos, a relief map with routes, beams and landmarks, split-flap arrivals board
+   COLOUR and TYPE: night ink with one warm amber, deep sea teal on the map; Archivo, expanded for titles
+   LAYOUT: hero film, arrivals, the week, the journey (map plus film behind scrolling cards), good to know, footer */
+:root{--bg:#06080c;--bg2:#0a0f16;--ink:#f4efe7;--mut:rgba(244,239,231,.72);--line:rgba(255,255,255,.14);--acc:#ffb45e;--acc-ink:#1a1004;--glass:rgba(10,14,20,.5);--card:rgba(255,255,255,.045);--kkb:#8fd8cc}
+.hdr{background:linear-gradient(180deg,rgba(6,8,12,.72),rgba(6,8,12,0))}
+html.scrolled .hdr{background:rgba(6,8,12,.74);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
+.ic{width:18px;height:18px;flex:none}
+.grain{position:absolute;inset:-50%;pointer-events:none;opacity:.07;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");animation:grain .9s steps(5) infinite}
+@keyframes grain{0%{transform:translate(0,0)}20%{transform:translate(-3%,2%)}40%{transform:translate(2%,-3%)}60%{transform:translate(-2%,-1%)}80%{transform:translate(3%,3%)}100%{transform:translate(0,0)}}
+.cap{position:absolute;z-index:6;right:max(3vw,14px);bottom:12px;font-size:11px;color:rgba(255,255,255,.6);max-width:46vw;text-align:right;pointer-events:none;text-shadow:0 1px 6px rgba(0,0,0,.8)}
+
+/* hero */
+.hero{position:relative;min-height:100svh;overflow:hidden;background:#05060a;display:flex;flex-direction:column;justify-content:flex-end}
+.hero-v{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.04);animation:hz 30s ease-out both}
+@keyframes hz{from{transform:scale(1.16)}to{transform:scale(1.02)}}
+.hero .shade{position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(5,6,10,.5) 0%,rgba(5,6,10,0) 26%,rgba(5,6,10,.12) 50%,rgba(5,6,10,.94) 100%),linear-gradient(90deg,rgba(5,6,10,.55),transparent 60%)}
+.hero-t{position:relative;z-index:3;padding:calc(var(--hdr) + 40px) max(5vw,16px) 0;max-width:980px}
+.kick{font-weight:650;color:var(--acc);margin-bottom:18px;font-size:15px}
+.hero h1{font-size:clamp(50px,9.4vw,150px);line-height:.95;font-weight:800;font-stretch:125%;text-shadow:0 14px 50px rgba(0,0,0,.45)}
+.ln{display:block;overflow:hidden;padding-bottom:.05em}
+.ln>span{display:block;transform:translateY(105%)}
+html:not(.intro-open) .ln>span{animation:rise 1.2s cubic-bezier(.16,1,.3,1) .2s forwards}
+html:not(.intro-open) .ln:nth-child(2)>span{animation-delay:.32s}
+@keyframes rise{to{transform:none}}
+.lede{max-width:600px;margin-top:18px;font-size:clamp(16px,1.4vw,19px);color:var(--ink);text-shadow:0 2px 18px rgba(0,0,0,.7)}
+.cnt-box{margin-top:24px}
+.cnt-box p{font-size:13px;font-weight:650;color:var(--acc);margin-bottom:8px}
+.cnt-box div{display:flex;gap:10px;flex-wrap:wrap}
+.cnt-box span{display:flex;flex-direction:column;align-items:center;min-width:74px;padding:10px 12px;border-radius:16px;background:rgba(10,14,20,.5);border:1px solid var(--line);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+.cnt-box b{font:800 clamp(26px,3vw,40px)/1 var(--f);font-variant-numeric:tabular-nums;font-stretch:110%}
+.cnt-box i{font-style:normal;font-size:11.5px;color:var(--mut);margin-top:4px}
+.hero-b{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.legend{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin-top:18px;font-size:13px;color:var(--mut)}
+.legend span:not(.pay){margin-right:8px}
+.lines{position:relative;z-index:3;list-style:none;margin:28px 0 0;padding:16px max(5vw,16px) max(5vh,30px);display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;border-top:1px solid var(--line)}
+.lines button{display:flex;gap:10px;align-items:baseline;text-align:left;background:none;border:0;padding:6px 0;cursor:pointer;color:var(--mut);font-size:13.5px;line-height:1.35}
+.lines button:hover{color:var(--ink)}
+.lines b{font:800 18px/1 var(--f);color:var(--acc)}
+html:not(.intro-open) .hero-t>*:not(h1),html:not(.intro-open) .lines{animation:fade 1.1s .7s both}
+@keyframes fade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@media (max-width:900px){.lines{grid-template-columns:1fr 1fr}.lines li:last-child{grid-column:1/-1}}
+@media (max-width:560px){.lines{display:none}.cnt-box span{min-width:64px;padding:8px}.hero-t{padding-bottom:40px}}
+
+/* sections */
+.sec{padding:clamp(70px,9vw,120px) 0;position:relative}
+.sec-h{font-size:clamp(32px,4.6vw,62px);line-height:1;font-weight:800;font-stretch:122%;margin-bottom:14px}
+.sec-p{color:var(--mut);max-width:620px;margin-bottom:clamp(22px,3vw,34px)}
+.arrivals{background:linear-gradient(180deg,#05060a,var(--bg2))}
+.arr-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center}
+@media (max-width:900px){.arr-grid{grid-template-columns:1fr}}
+.arr-r{background:rgba(255,255,255,.04)}.arr-time{color:var(--acc)}
+
+/* widgets */
+.w{margin-top:18px;padding:16px;border-radius:18px;background:rgba(255,255,255,.05);border:1px solid var(--line)}
+.arrivals .w{margin:0;padding:20px}
+.w-h{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:700;color:var(--ink);margin-bottom:12px}
+.w-h .ic{color:var(--acc)}
+.w-f{margin-top:12px;font-size:13px;color:var(--mut)}
+.board{--t:clamp(11px,1.25vw,17px);background:#0d1018;border-radius:14px;padding:8px 12px;border:1px solid rgba(255,255,255,.06)}
+.brow{display:flex;flex-wrap:wrap;gap:8px 12px;padding:10px 0;align-items:center}
+.brow+.brow{border-top:1px solid rgba(255,255,255,.06)}
+.brow.mine{margin-inline:-8px;padding-inline:8px;border-radius:10px;background:rgba(255,180,94,.1);box-shadow:inset 0 0 0 1.5px rgba(255,180,94,.5)}
+.cells{display:flex;gap:2px}
+.brow .cw{order:3;flex-basis:100%}
+.fl-t{width:var(--t);height:calc(var(--t)*1.42);border-radius:3px;display:grid;place-items:center;background:linear-gradient(#1c2232 0 49.5%,#131826 50.5%);font:700 calc(var(--t)*.8)/1 var(--f);font-stretch:80%;color:#ffc46b;position:relative;overflow:hidden}
+.fl-t::after{content:"";position:absolute;inset:50% 0 auto;height:1px;background:#000}
+.fl-t.flip{animation:flp .08s linear}@keyframes flp{from{transform:scaleY(.2)}to{transform:none}}
+.cells.cs .fl-t{color:#7ff0c9}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.tchip{padding:5px 9px;border-radius:999px;border:1px solid var(--line);font-size:12.5px;font-variant-numeric:tabular-nums;color:var(--mut)}
+.tchip.next{background:var(--acc);color:var(--acc-ink);border-color:var(--acc);font-weight:700}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:12px}
+.stats b{display:block;font:800 clamp(20px,2vw,28px)/1.05 var(--f);font-stretch:110%;font-variant-numeric:tabular-nums;color:var(--ink)}
+.stats span{display:block;font-size:12px;color:var(--mut);margin-top:4px;line-height:1.3}
+.tl{list-style:none;margin:0;padding:0 0 0 14px;border-left:2px solid rgba(255,180,94,.35);display:grid;gap:8px}
+.tl li{position:relative;font-size:13.5px;color:var(--mut)}
+.tl li::before{content:"";position:absolute;left:-20px;top:6px;width:10px;height:10px;border-radius:50%;background:var(--bg2);border:2px solid var(--acc)}
+.tl b{color:var(--ink);margin-right:8px;font-variant-numeric:tabular-nums}
+.nyc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.nyc div{padding:10px 6px;border-radius:12px;background:rgba(0,0,0,.25);text-align:center}
+.nyc b{display:block;font:800 26px/1 var(--f);font-variant-numeric:tabular-nums}
+.nyc span{font-size:11px;color:var(--mut)}
+.hny{font:800 26px/1.1 var(--f);color:var(--acc)}
+
+/* the week */
+.week{background:var(--bg2)}
+.tiles{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px max(5vw,16px) 18px;scrollbar-width:thin}
+.tile{flex:0 0 clamp(230px,24vw,300px);aspect-ratio:3/4;scroll-snap-align:start;position:relative;border:0;border-radius:18px;overflow:hidden;cursor:pointer;background-size:cover;background-position:center;text-align:left;padding:0;color:#fff;transition:transform .5s cubic-bezier(.16,1,.3,1)}
+.tile::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.1) 25%,rgba(0,0,0,.88))}
+.tile:hover{transform:translateY(-6px)}
+.tile-n{position:absolute;left:16px;top:12px;font:800 44px/1 var(--f);font-stretch:125%;text-shadow:0 6px 24px rgba(0,0,0,.5)}
+.tile-t{position:absolute;left:16px;right:16px;bottom:16px;display:flex;flex-direction:column;align-items:flex-start;gap:6px}
+.tile-t small{font-size:12px;color:var(--acc);font-weight:650}
+.tile-t b{font:800 20px/1.08 var(--f);font-stretch:112%}
+.tile-s{display:flex;flex-wrap:wrap;gap:4px}
+.tile-s i{font-style:normal;font-size:11px;padding:3px 7px;border-radius:999px;background:rgba(255,255,255,.14)}
+.tile .pay{font-size:11px;padding:4px 9px}
+
+/* the journey stage */
+.jwrap{position:relative;background:#0b2a3a}
+.stage{position:sticky;top:0;height:100svh;overflow:hidden;background:#0b2a3a}
+#jmap{position:absolute;inset:0}
+.stage .maplibregl-canvas{outline:none}
+.tint{position:absolute;inset:0;z-index:1;pointer-events:none;opacity:0;transition:opacity 1.6s ease,background 1.6s ease;mix-blend-mode:multiply}
+.stage[data-l=golden] .tint{opacity:.4;background:radial-gradient(120% 90% at 70% 20%,#ffd9a0,#c8743c)}
+.stage[data-l=dusk] .tint{opacity:.48;background:linear-gradient(180deg,#6a4c8c,#2a3a6a)}
+.stage[data-l=night] .tint{opacity:.6;background:linear-gradient(180deg,#0a1530,#06101e)}
+.pl{pointer-events:none;font:700 12px/1 var(--f);letter-spacing:.06em;color:rgba(255,255,255,.82);text-shadow:0 1px 8px rgba(0,0,0,.8),0 0 2px rgba(0,0,0,.9);white-space:nowrap}
+.pl.sm{font-size:10.5px}
+.pl.sea{font-style:italic;letter-spacing:.04em;font-weight:500;color:rgba(210,240,255,.8)}
+.pl.mtn{font-weight:600;color:rgba(255,235,210,.8);letter-spacing:.08em}
+.film{position:absolute;inset:0;z-index:3;pointer-events:none;clip-path:circle(0 at var(--cx,60%) var(--cy,50%));visibility:hidden;transition:clip-path 1s cubic-bezier(.7,0,.25,1),visibility 0s 1s}
+.film.open{clip-path:circle(150vmax at var(--cx,60%) var(--cy,50%));visibility:visible;transition:clip-path 1.25s cubic-bezier(.65,0,.2,1),visibility 0s}
+.fs{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;transition:opacity 1.1s ease}
+.fs.on{opacity:1}
+.fs.kb{animation:kb 14s cubic-bezier(.2,.6,.2,1) both}
+@keyframes kb{from{transform:scale(1.14) translate3d(-1%,1%,0)}to{transform:scale(1.02)}}
+.fs video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .6s ease}
+.fs video.ok{opacity:1}
+.fs.still video{display:none}
+.film .grain{z-index:2}
+.stage .shade{position:absolute;inset:0;z-index:4;pointer-events:none;background:linear-gradient(90deg,rgba(6,10,16,.72) 0%,rgba(6,10,16,.18) 42%,rgba(6,10,16,0) 62%),linear-gradient(180deg,rgba(6,10,16,.6) 0%,transparent 24%,transparent 70%,rgba(6,10,16,.7) 100%)}
+.stage .cap{z-index:6}
+.cfw{position:absolute;inset:0;z-index:2;pointer-events:none;opacity:0;transition:opacity 1s ease}
+.stage[data-fw="1"]:not(.filming) .cfw{opacity:1}
+.cfw i{position:absolute;width:clamp(120px,16vw,240px);aspect-ratio:1;margin:calc(clamp(120px,16vw,240px)/-2) 0 0 calc(clamp(120px,16vw,240px)/-2);border-radius:50%;background:radial-gradient(circle,var(--c) 0 3%,transparent 4% 30%,var(--c) 31% 33%,transparent 34% 58%,var(--c) 59% 61%,transparent 62%);-webkit-mask:repeating-conic-gradient(#000 0 5deg,transparent 5deg 18deg);mask:repeating-conic-gradient(#000 0 5deg,transparent 5deg 18deg);transform:scale(.1);opacity:0;filter:drop-shadow(0 0 10px var(--c))}
+.stage[data-fw="1"] .cfw i{animation:burst 2.8s cubic-bezier(.1,.7,.3,1) infinite}
+@keyframes burst{0%{transform:scale(.1);opacity:0}8%{opacity:1}70%{opacity:.85}100%{transform:scale(1.15);opacity:0}}
+.dhd{position:absolute;z-index:5;left:max(5vw,16px);top:calc(var(--hdr) + 18px);pointer-events:none;max-width:min(620px,80vw)}
+.dhd p{font:700 12.5px/1 var(--f);color:var(--acc);margin-bottom:6px;animation:cdIn .9s cubic-bezier(.16,1,.3,1) both}
+.dhd b{display:block;font:800 clamp(22px,2.4vw,34px)/1.04 var(--f);font-stretch:118%;text-shadow:0 6px 30px rgba(0,0,0,.6);animation:cdIn 1s cubic-bezier(.16,1,.3,1) .08s both}
+@keyframes cdIn{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.mini{position:absolute;z-index:5;right:max(3vw,16px);bottom:44px;width:240px;padding:12px 14px 8px;border-radius:18px;background:rgba(8,14,22,.55);border:1px solid var(--line);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);pointer-events:none;opacity:0;transform:translateY(10px);transition:opacity .5s,transform .6s cubic-bezier(.16,1,.3,1)}
+.stage.filming .mini{opacity:1;transform:none}
+.mini p{font-size:11.5px;color:var(--mut);margin-bottom:6px;display:flex;justify-content:space-between}
+.mini svg{width:100%;height:auto;overflow:visible;display:block}
+.mini .r0{fill:none;stroke:rgba(255,255,255,.22);stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.mini .r1{fill:none;stroke:var(--acc);stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;transition:stroke-dashoffset 1.4s cubic-bezier(.4,0,.2,1)}
+.mini circle{fill:#fff}.mini circle.hi{fill:var(--acc)}
+.mini text{font:650 10px var(--f);fill:#fff;opacity:0;transition:opacity .4s}.mini text.hi{opacity:1}
+.stools{position:absolute;z-index:6;right:max(3vw,16px);top:calc(var(--hdr) + 16px);display:flex;flex-direction:column;align-items:flex-end;gap:8px}
+.vbtn{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:999px;padding:9px 14px;background:rgba(8,14,22,.6);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);font-size:13px;font-weight:650;cursor:pointer}
+.vbtn .ic{color:var(--acc)}
+.mlegend{display:flex;gap:10px;font-size:11.5px;color:var(--mut);padding:6px 10px;border-radius:999px;background:rgba(8,14,22,.5);transition:opacity .4s}
+.stage.filming .mlegend{opacity:0}
+.mlegend span{display:flex;align-items:center;gap:5px}
+.mlegend i{width:16px;height:0;border-top:2.5px solid #fff6e8}.mlegend .lg-f,.mlegend .lg-b{border-top-style:dashed}.mlegend .lg-f{border-color:rgba(255,255,255,.55)}
+.crail{position:absolute;z-index:5;right:max(2.4vw,14px);top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:8px;pointer-events:none}
+.crail span{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;border:1px solid var(--line);background:rgba(6,16,24,.5);font:700 11px/1 var(--f);color:var(--mut);transition:all .5s cubic-bezier(.16,1,.3,1)}
+.crail span.done{border-color:rgba(255,180,94,.45);color:var(--acc)}
+.crail span.on{background:var(--acc);color:var(--acc-ink);border-color:var(--acc);transform:scale(1.2);box-shadow:0 0 0 6px rgba(255,180,94,.22)}
+.stage .mk{z-index:1}
+
+/* scrolling cards */
+.jsteps{position:relative;z-index:7;margin-top:-100svh;padding-bottom:30vh;pointer-events:none}
+.jsteps .card,.jsteps button,.jsteps a{pointer-events:auto}
+.cz,.st{min-height:94vh;display:flex;align-items:center;padding:0 max(5vw,16px)}
+.st-day{min-height:110vh}.cz{min-height:110vh}
+.card{width:min(470px,100%);padding:24px 24px 22px;border-radius:22px;background:rgba(8,12,18,.6);border:1px solid var(--line);-webkit-backdrop-filter:blur(22px) saturate(1.3);backdrop-filter:blur(22px) saturate(1.3);box-shadow:0 40px 80px -40px rgba(0,0,0,.9);opacity:.3;transform:translateY(30px) scale(.985);transition:opacity .7s ease,transform .9s cubic-bezier(.16,1,.3,1)}
+.st.on .card,.cz.on .card{opacity:1;transform:none}
+.card.big{width:min(540px,100%)}
+.card .tm{display:flex;align-items:center;gap:10px;font-size:13px;color:var(--acc);font-variant-numeric:tabular-nums}
+.card .tm b{font-weight:750}.card .tm em{font-style:normal;color:var(--mut);margin-left:auto;font-size:12px}
+.card .ico{display:grid;place-items:center;width:34px;height:34px;border-radius:11px;background:rgba(255,180,94,.14);border:1px solid rgba(255,180,94,.3);color:var(--acc)}
+.card h2{font-size:clamp(30px,3.2vw,46px);line-height:1.02;font-weight:800;font-stretch:120%;margin:14px 0 10px}
+.card h2 span{display:block;font-size:.42em;color:var(--acc);font-stretch:100%;margin-bottom:6px}
+.card h3{font-size:clamp(24px,2.3vw,32px);line-height:1.05;font-weight:780;font-stretch:115%;margin:12px 0 8px}
+.card>p{color:var(--mut)}
+.card .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px;align-items:center}
+.card .all{font-size:12.5px;color:var(--mut)}
+.go{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:rgba(255,255,255,.06);border-radius:999px;padding:5px 11px;font-size:12.5px;font-weight:650;cursor:pointer}
+.go .ic{width:15px;height:15px;color:var(--acc)}.go.on{background:var(--acc);color:var(--acc-ink);border-color:var(--acc)}.go.on .ic{color:var(--acc-ink)}
+.card .note{display:flex;gap:10px;align-items:flex-start;margin-top:14px;font-size:14px;color:var(--mut)}
+.card .note .ic{color:var(--acc);margin-top:2px}
+.card .btn{margin-top:16px}.btn .ic{width:16px;height:16px}
+.th-row{display:flex;gap:6px;margin-top:14px;overflow-x:auto;scrollbar-width:none}
+.th{flex:0 0 84px;height:56px;border-radius:10px;border:1px solid var(--line);background-size:cover;background-position:center;cursor:pointer;position:relative;padding:0}
+.th-v{position:absolute;right:5px;bottom:5px;display:grid;place-items:center;width:20px;height:20px;border-radius:50%;background:rgba(0,0,0,.55)}
+.th-v .ic{width:11px;height:11px;fill:#fff;stroke:none}
+.dayb{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:16px}
+.dayb button{display:flex;gap:8px;align-items:baseline;text-align:left;padding:9px 10px;border-radius:12px;border:1px solid var(--line);background:rgba(255,255,255,.04);font-size:13px;cursor:pointer}
+.dayb b{color:var(--acc)}
+@media (max-width:760px){
+  .crail,.mini,.mlegend{display:none}
+  .stools{top:auto;bottom:calc(64vh + 8px);right:12px}
+  .dhd{top:calc(var(--hdr) + 10px)}.dhd b{font-size:20px}
+  .cz,.st{align-items:flex-end;padding-bottom:6vh;min-height:100vh}
+  .card{padding:18px 16px 16px;max-height:62vh;overflow:auto;overscroll-behavior:contain}
+  .cz .card,.st-day .card{max-height:76vh}
+  .stats{grid-template-columns:1fr 1fr 1fr;gap:8px}.stats b{font-size:19px}
+  .stage .shade{background:linear-gradient(180deg,rgba(6,10,16,.66) 0%,transparent 24%,transparent 40%,rgba(6,10,16,.85) 78%)}
+  .pc figure{width:150px}.pc img{height:92px}.pc img.pc-1{width:70px;height:54px;right:-18px}
+  .stage .cap{display:none}
+}
+
+/* below the stage */
+.ess-sec{background:linear-gradient(180deg,#0b2a3a,var(--bg) 26%);z-index:8}
+.ess{background:rgba(255,255,255,.04)}
+.foot{background:var(--bg)}
+
+/* intro on real footage */
+.intro .in-v{object-fit:cover;width:106%;height:106%}
+.intro .kb{animation:kb 18s cubic-bezier(.2,.6,.2,1) both}
+.in-low{align-items:flex-end;padding-bottom:12vh}
+.ist-fly .fl{background:rgba(8,12,18,.55);border:1px solid var(--line);border-radius:22px;padding:22px 26px;-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+@media (prefers-reduced-motion:reduce){.grain,.cfw i,.fs.kb,.intro .kb,.hero-v{animation:none!important}.film,.film.open{transition:none}}
+.hpick{position:absolute;z-index:5;right:max(3vw,14px);top:calc(var(--hdr) + 14px);max-width:min(420px,60vw);padding:10px;border-radius:16px;background:rgba(8,12,18,.62);border:1px dashed rgba(255,180,94,.6);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+.hpick p{font-size:11.5px;color:var(--acc);font-weight:700;margin:0 0 8px 4px}
+.hpick div{display:grid;gap:4px}
+.hpick button{display:flex;align-items:center;gap:10px;text-align:left;border:1px solid transparent;background:none;border-radius:10px;padding:6px 8px;font-size:13px;cursor:pointer;color:var(--mut)}
+.hpick button b{display:grid;place-items:center;width:24px;height:24px;border-radius:50%;background:rgba(255,255,255,.1);color:var(--ink);font-size:12px;flex:none}
+.hpick button[aria-pressed=true]{border-color:var(--acc);color:var(--ink)}.hpick button[aria-pressed=true] b{background:var(--acc);color:var(--acc-ink)}
+@media (max-width:760px){.hpick{left:12px;right:12px;max-width:none;top:calc(var(--hdr) + 6px)}.hpick div{display:flex;flex-wrap:wrap}.hpick span{display:none}.hero-t{padding-top:calc(var(--hdr) + 110px)}}
+
+/* ---------- real dates instead of bare day numbers ---------- */
+.lines b{display:flex;flex-direction:column;align-items:flex-start;gap:3px;min-width:34px}
+.lines b small{font:700 10px/1 var(--f);letter-spacing:.12em;text-transform:uppercase;color:var(--mut)}
+.tile-n{display:flex;flex-direction:column;gap:4px}
+.tile-n small{font:700 12px/1 var(--f);font-stretch:100%;letter-spacing:.16em;text-transform:uppercase;opacity:.85}
+.crail span{width:36px;height:36px;flex-direction:column;gap:1px;line-height:1}
+.crail span{display:flex;align-items:center;justify-content:center}
+.crail span small{font:700 7px/1 var(--f);letter-spacing:.1em;text-transform:uppercase;opacity:.8}
+.dayb b{white-space:nowrap}
+
+/* ---------- daily lunch note ---------- */
+.lunch{display:flex;align-items:center;gap:8px;margin-top:12px;font-size:13.5px;color:var(--ink)}
+.lunch .ic{width:17px;height:17px;color:var(--acc);flex:none}
+
+/* ---------- scroll cue: starts in the hero, then follows the reader down every section ---------- */
+.scue{position:fixed;z-index:44;left:77%;top:50%;translate:-50% -50%;scale:1;display:flex;flex-direction:column;align-items:center;gap:14px;color:#fff;text-decoration:none;opacity:0;pointer-events:none;-webkit-tap-highlight-color:transparent;
+  transition:left 1s cubic-bezier(.65,0,.35,1),top 1s cubic-bezier(.65,0,.35,1),translate 1s cubic-bezier(.65,0,.35,1),scale 1s cubic-bezier(.65,0,.35,1),opacity .6s ease}
+.scue.on{opacity:1;pointer-events:auto}
+.scue::before{content:'';position:absolute;inset:-70px -110px;z-index:-1;pointer-events:none;background:radial-gradient(closest-side,rgba(5,6,10,.42),rgba(5,6,10,0));transition:opacity .5s}
+.scue::after{content:'';position:absolute;inset:-14px -30px;z-index:-1;pointer-events:none;border-radius:30px;background:rgba(6,10,16,.62);border:1px solid rgba(255,255,255,.14);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);opacity:0;transition:opacity .2s}
+.scue.dock{left:50%;top:calc(100% - 22px);translate:-50% -100%;scale:.8}
+.scue.dock::before{opacity:0}
+.scue.dock::after{opacity:1;transition:opacity .5s .55s}
+.scue-m{position:relative;width:28px;height:46px;border-radius:16px;border:1.5px solid rgba(255,255,255,.8);animation:scue-ring 2.4s ease-out infinite;transition:border-color .3s}
+.scue-m i{position:absolute;left:50%;top:9px;width:3px;height:9px;margin-left:-1.5px;border-radius:3px;background:var(--acc);animation:scue-dot 2.4s cubic-bezier(.6,0,.35,1) infinite}
+.scue-m::after{content:'';position:absolute;inset:-5px;border-radius:21px;border:1.5px solid var(--acc);opacity:0;pointer-events:none}
+.scue-t{font:650 11px/1 var(--f);letter-spacing:.34em;padding-left:.34em;text-transform:uppercase;color:rgba(255,255,255,.92);text-shadow:0 2px 14px rgba(0,0,0,.55);white-space:nowrap}
+.scue-c{display:flex;flex-direction:column;align-items:center;margin-top:-6px;transition:opacity .6s,height .6s}
+.scue-c i{display:block;width:9px;height:9px;margin-top:-2px;border-right:1.5px solid rgba(255,255,255,.85);border-bottom:1.5px solid rgba(255,255,255,.85);transform:rotate(45deg);opacity:0;animation:scue-chev 2.4s ease-in-out infinite}
+.scue-c i:nth-child(2){animation-delay:.22s}
+.scue.dock .scue-c{opacity:0;height:0}
+.scue:hover .scue-m,.scue:focus-visible .scue-m{border-color:#fff}
+.scue:focus-visible{outline:none}
+.scue:focus-visible .scue-t{text-decoration:underline;text-underline-offset:6px}
+/* first appearance: pop in, letters gather, two rings, three bounces */
+.scue.enter{animation:scue-in 1s cubic-bezier(.2,1.3,.4,1) both}
+.scue.enter .scue-t{animation:scue-txt 1.3s .25s cubic-bezier(.16,1,.3,1) both}
+.scue.enter .scue-m{animation:scue-bounce .8s 1s 3 ease-in-out,scue-ring 2.4s ease-out infinite}
+.scue.enter .scue-m::after{animation:scue-burst 1.1s .45s ease-out 2}
+.scue.enter::before{animation:scue-glow 2.4s ease-out both}
+/* a small nudge each time a new section starts */
+.scue.nudge .scue-m{animation:scue-bounce .7s 2 ease-in-out,scue-ring 2.4s ease-out infinite}
+@keyframes scue-in{0%{opacity:0;transform:scale(.4);filter:blur(10px)}55%{opacity:1;transform:scale(1.12);filter:blur(0)}100%{opacity:1;transform:scale(1)}}
+@keyframes scue-txt{from{opacity:0;letter-spacing:1.1em}to{opacity:1;letter-spacing:.34em}}
+@keyframes scue-bounce{0%,100%{transform:translateY(0)}45%{transform:translateY(9px)}}
+@keyframes scue-burst{0%{opacity:.95;transform:scale(1)}100%{opacity:0;transform:scale(2.4)}}
+@keyframes scue-glow{0%{background:radial-gradient(closest-side,rgba(255,180,94,.38),rgba(5,6,10,0))}100%{background:radial-gradient(closest-side,rgba(5,6,10,.42),rgba(5,6,10,0))}}
+@keyframes scue-dot{0%{transform:translateY(0);opacity:0}14%{opacity:1}62%{transform:translateY(17px);opacity:1}82%,100%{transform:translateY(19px);opacity:0}}
+@keyframes scue-ring{0%{box-shadow:0 0 0 0 rgba(255,180,94,.32)}70%,100%{box-shadow:0 0 0 14px rgba(255,180,94,0)}}
+@keyframes scue-chev{0%{opacity:0;transform:translateY(-5px) rotate(45deg)}40%{opacity:.95}80%,100%{opacity:0;transform:translateY(6px) rotate(45deg)}}
+html.intro-open .scue,html.playing .scue{opacity:0!important;pointer-events:none!important}
+@media (max-width:900px){
+  .scue,.scue.dock{left:50%;top:calc(100% - max(16px,env(safe-area-inset-bottom,0px)) - 10px);translate:-50% -100%;scale:1;flex-direction:row;gap:10px}
+  .scue::before{display:none}.scue::after,.scue.dock::after{inset:-10px -18px;opacity:1;background:rgba(6,10,16,.66);border-color:rgba(255,255,255,.16)}
+  .scue-m{width:18px;height:28px;border-radius:10px}.scue-m::after{border-radius:14px;inset:-4px}
+  .scue-m i{top:5px;width:2px;height:6px;margin-left:-1px;animation-name:scue-dot-s}
+  .scue-t{font-size:10px;letter-spacing:.26em;padding-left:.26em}
+  .scue-c{display:none}
+  @keyframes scue-txt{from{opacity:0;letter-spacing:.8em}to{opacity:1;letter-spacing:.26em}}
+  .lines{padding-bottom:84px}}
+@keyframes scue-dot-s{0%{transform:translateY(0);opacity:0}14%{opacity:1}62%{transform:translateY(9px);opacity:1}82%,100%{transform:translateY(10px);opacity:0}}
+@media (max-width:560px){.hero-t{padding-bottom:84px}}
+@media (prefers-reduced-motion:reduce){.scue{transition:opacity .3s}.scue-m,.scue-m i,.scue-c i,.scue.enter,.scue.enter *,.scue.nudge .scue-m{animation:none!important}.scue-m i{opacity:1;transform:translateY(8px)}.scue-c i{opacity:.8}}
+@media (max-width:560px){.dayb button{flex-direction:column;gap:4px}}
+
+</style>
+</head>
+<body>
+<div class="intro" id="intro"></div>
+<div id="app"></div>
+<script id="mljs" src="https://cdn.jsdelivr.net/npm/maplibre-gl@4.7.1/dist/maplibre-gl.js" defer></script>
+<script>
+const CREDITS={"bluewaters": {"t": "Magical Bluewaters.jpg", "by": "Tikaryarini", "lic": "CC BY-SA 4.0"}, "camels": {"t": "Dubai Camel Riding.jpg", "by": "Clémence Jacqueri", "lic": "CC BY-SA 4.0"}, "canesfood": {"t": "Raising Cane's 3 Finger Combo.jpg", "by": "Shoshanah", "lic": "CC BY 2.0"}, "canesstore": {"t": "Raising Cane's Chicken Fingers restaurant at Union Station in Washington, D.C. 01.jpg", "by": "Harrison Keely", "lic": "CC BY 4.0"}, "corniche": {"t": "Khorfakkan Corniche.jpg", "by": "Iwona Rege", "lic": "CC BY-SA 4.0"}, "dunecar": {"t": "Desert Safari - Dubai.JPG", "by": "Siddeshindia", "lic": "CC BY-SA 3.0"}, "dxbin": {"t": "Dubai International Airport interior of Terminal 3, 2019, 04.jpg", "by": "Chris Olszewski", "lic": "CC BY-SA 4.0"}, "dxbout": {"t": "1 Dubai International Airport Terminal 3.jpg", "by": "EditQ", "lic": "CC0"}, "fujroad": {"t": "Road between Fujairah mountains.jpg", "by": "Aleksandr Serebrennikov", "lic": "CC BY 4.0"}, "gifts": {"t": "Christmas Tree and Presents.jpg", "by": "Alhill42", "lic": "CC BY-SA 4.0"}, "hattakayak": {"t": "Hatta Dam Kayaking.jpg", "by": "Chrome231", "lic": "CC BY-SA 4.0"}, "hattalake": {"t": "Picturesque view in Hatta Dam.jpg", "by": "Tms2007", "lic": "CC BY-SA 4.0"}, "hero": {"t": "Dubai skyline unsplash.jpg", "by": "Robert Bock", "lic": "CC0"}, "hills": {"t": "Dubai Hills Mall Arcade.jpg", "by": "Alaaeldahshan", "lic": "CC BY-SA 4.0"}, "khorfall": {"t": "Khor Fakkan Waterfall.jpg", "by": "Philosographer", "lic": "CC BY-SA 4.0"}, "lakeboat": {"t": "Boat on the Burj Khalifa Lake at night.jpg", "by": "Aleksandar Pasaric", "lic": "CC0"}, "madinat": {"t": "Madinat Jumeirah-Dubai3286.JPG", "by": "Diego Delso", "lic": "CC BY-SA 3.0"}, "mallin": {"t": "13 Dubai Mall interior with palm trees - Dubai UAE.jpg", "by": "Marek Ślusarczyk (Tupungato)", "lic": "CC BY 3.0"}, "marinanight": {"t": "A night at the Dubai Marina.jpg", "by": "GenerousExistence", "lic": "CC BY-SA 4.0"}, "moe": {"t": "Mall of the Emirates, Dubai (Ank Kumar) 03.jpg", "by": "Ank Kumar", "lic": "CC BY-SA 4.0"}, "naia": {"t": "Ninoy Aquino International Airport Terminal 3 in 2023.jpg", "by": "Manila International Airport Authority", "lic": "Public domain"}, "nyeburj": {"t": "Dubai 2015 (15539711613).jpg", "by": "Bengin Ahmad", "lic": "CC BY 2.0"}, "seefnight": {"t": "Al Seef Park.jpg", "by": "Leakingh", "lic": "CC BY-SA 4.0"}, "ski": {"t": "SkiDubai.JPG", "by": "Frédéric Vinee", "lic": "CC BY-SA 3.0"}, "ski3": {"t": "Mall of the Emirates - Ski Dubai.jpg", "by": "Davide Mauro", "lic": "CC BY-SA 4.0"}, "skyline": {"t": "Dubai skyscrapers at night 2011.jpg", "by": "Michaelbibin from Pixabay", "lic": "CC0"}, "souk": {"t": "Dubai - Souk Madinat Jumeirah - panoramio (1).jpg", "by": "giggel", "lic": "CC BY 3.0"}, "yacht": {"t": "Dubai marina from yacht.jpg", "by": "Abubakr87", "lic": "CC BY-SA 4.0"}};
+const FOOT={"h-blue": {"t": "City Lights, Burj Khalifa, Dubai, Arab", "by": "Hyperlapse Pro"}, "h-fog": {"t": "Sunrise, Golden Hour, Burj Khalifa, Dubai Skyline", "by": "Dubassy"}, "h-marina": {"t": "Skyscrapers, City Lights, Ferris Wheel, Waterway", "by": "Reinis Kaspars"}, "h-palm": {"t": "Dubai, Palm Jumeirah, Atlantis, UAE", "by": "Reinis Kaspars"}, "h-pink": {"t": "Timelapse, Modern Architecture, Burj Khalifa, United Arab Emirates", "by": "Hyperlapse Pro"}, "v-ainnight": {"t": "Vibrant Ferris Wheel, Modern Architecture, Illuminated", "by": "Reinis Kaspars"}, "v-bags": {"t": "Bags, Legs, Carrying, Shop", "by": "Vitaly Gariev"}, "v-burj": {"t": "City Lights, Burj Khalifa, Dubai, Arab", "by": "Hyperlapse Pro"}, "v-burjalarab": {"t": "Burj Al Arab, Dubai, Tourism, Hyperlapse", "by": "Hyperlapse Pro"}, "v-camels": {"t": "Camel, Desert, Dry", "by": "Alejandro Campollo"}, "v-carousel": {"t": "Amusement Park, Spinning, Bright, Carousel", "by": "Guillaume Lomprez"}, "v-cheers": {"t": "Drink, Cheers, Champagne, Party", "by": "Via Films"}, "v-creek": {"t": "Cityscape, Seagulls, Scenic View, Traditional Architecture", "by": "Nathan Moine"}, "v-dunes": {"t": "All Terrain Vehicle, Dubai, Driving, Adventure Trip", "by": "Alpha Visuals"}, "v-feast": {"t": "Vietnam, Traditional, Apartment, Reunion", "by": "Phong Croco"}, "v-fireworks": {"t": "Fireworks Display, Festive Atmosphere, Night, Holiday", "by": "Oprea Maxim"}, "v-fountain": {"t": "United Arab Emirates, Musical Fountain, City, Buildings", "by": "Hyperlapse Pro"}, "v-fountain2": {"t": "Cityscape, City Lights, Downtown, Fountain", "by": "Reinis Kaspars"}, "v-gifts": {"t": "Christmas Tree, Gift, Twinkling Lights", "by": "Film Spirits"}, "v-hattaroad": {"t": "Desert, Hatta, Drone, FPV", "by": "Thomas Gellert"}, "v-hattatown": {"t": "Desert, Town, Hatta, Drone", "by": "Thomas Gellert"}, "v-heritage": {"t": "Dubai, Emirati Culture, Abra, Cinematic", "by": "Nadeem Rifai"}, "v-landing": {"t": "Airplane, Landing, Airport, Runway", "by": "Danil Rudenko"}, "v-landing2": {"t": "Airplane, Landing, Airport, Runway", "by": "Danil Rudenko"}, "v-mallin": {"t": "Dubai, United Arab Emirates, Mall, Decoration", "by": "Hyperlapse Pro"}, "v-pool": {"t": "Resort, Hotel, Pool, Trees", "by": "Dubassy"}, "v-skyline": {"t": "City Lights, Burj Khalifa, Urban Skyline, Dubai", "by": "Hyperlapse Pro"}, "v-window": {"t": "Clouds, Airplane, Air Travel, Flying", "by": "Escape Routine"}, "v-wine": {"t": "Christmas, Friends, Red Wine, Wine Glasses", "by": "Phong Croco"}, "v-wing": {"t": "Clouds, Wing, Window View, Airplane", "by": "Videophilia"}, "v-xmas": {"t": "Christmas, Holiday Home, Wrapped Gifts", "by": "Brad Day"}, "v-xmasmall": {"t": "Wreath, Holiday Season, Ornaments, Christmas Decorations", "by": "Brad Day"}, "v-xmkt": {"t": "City Square, Crowded, Carousel, Festive Lights", "by": "21 Aerials"}, "v-yachtdeck": {"t": "Urban, Water, Ocean, Sea", "by": "Reinis Kaspars"}, "v-yachtsun": {"t": "Yacht, Lifestyle, Tourist, United Arab Emirates", "by": "Reinis Kaspars"}};
+const FOOTAGE=[{"t": "City Lights, Burj Khalifa, Dubai, Arab", "by": "Hyperlapse Pro"}, {"t": "Sunrise, Golden Hour, Burj Khalifa, Dubai Skyline", "by": "Dubassy"}, {"t": "Skyscrapers, City Lights, Ferris Wheel, Waterway", "by": "Reinis Kaspars"}, {"t": "Dubai, Palm Jumeirah, Atlantis, UAE", "by": "Reinis Kaspars"}, {"t": "Timelapse, Modern Architecture, Burj Khalifa, United Arab Emirates", "by": "Hyperlapse Pro"}, {"t": "Vibrant Ferris Wheel, Modern Architecture, Illuminated", "by": "Reinis Kaspars"}, {"t": "Bags, Legs, Carrying, Shop", "by": "Vitaly Gariev"}, {"t": "Burj Al Arab, Dubai, Tourism, Hyperlapse", "by": "Hyperlapse Pro"}, {"t": "Camel, Desert, Dry", "by": "Alejandro Campollo"}, {"t": "Amusement Park, Spinning, Bright, Carousel", "by": "Guillaume Lomprez"}, {"t": "Drink, Cheers, Champagne, Party", "by": "Via Films"}, {"t": "Cityscape, Seagulls, Scenic View, Traditional Architecture", "by": "Nathan Moine"}, {"t": "All Terrain Vehicle, Dubai, Driving, Adventure Trip", "by": "Alpha Visuals"}, {"t": "Vietnam, Traditional, Apartment, Reunion", "by": "Phong Croco"}, {"t": "Fireworks Display, Festive Atmosphere, Night, Holiday", "by": "Oprea Maxim"}, {"t": "United Arab Emirates, Musical Fountain, City, Buildings", "by": "Hyperlapse Pro"}, {"t": "Cityscape, City Lights, Downtown, Fountain", "by": "Reinis Kaspars"}, {"t": "Christmas Tree, Gift, Twinkling Lights", "by": "Film Spirits"}, {"t": "Desert, Hatta, Drone, FPV", "by": "Thomas Gellert"}, {"t": "Desert, Town, Hatta, Drone", "by": "Thomas Gellert"}, {"t": "Dubai, Emirati Culture, Abra, Cinematic", "by": "Nadeem Rifai"}, {"t": "Airplane, Landing, Airport, Runway", "by": "Danil Rudenko"}, {"t": "Dubai, United Arab Emirates, Mall, Decoration", "by": "Hyperlapse Pro"}, {"t": "Resort, Hotel, Pool, Trees", "by": "Dubassy"}, {"t": "City Lights, Burj Khalifa, Urban Skyline, Dubai", "by": "Hyperlapse Pro"}, {"t": "Clouds, Airplane, Air Travel, Flying", "by": "Escape Routine"}, {"t": "Christmas, Friends, Red Wine, Wine Glasses", "by": "Phong Croco"}, {"t": "Clouds, Wing, Window View, Airplane", "by": "Videophilia"}, {"t": "Christmas, Holiday Home, Wrapped Gifts", "by": "Brad Day"}, {"t": "Wreath, Holiday Season, Ornaments, Christmas Decorations", "by": "Brad Day"}, {"t": "City Square, Crowded, Carousel, Festive Lights", "by": "21 Aerials"}, {"t": "Urban, Water, Ocean, Sea", "by": "Reinis Kaspars"}, {"t": "Yacht, Lifestyle, Tourist, United Arab Emirates", "by": "Reinis Kaspars"}];
+const VIDS=new Set(["h-palm", "v-ainnight", "v-bags", "v-burj", "v-burjalarab", "v-camels", "v-carousel", "v-cheers", "v-creek", "v-dunes", "v-feast", "v-fireworks", "v-fountain", "v-fountain2", "v-hattaroad", "v-hattatown", "v-heritage", "v-landing", "v-landing2", "v-mallin", "v-pool", "v-window", "v-wine", "v-wing", "v-xmas", "v-xmasmall", "v-xmkt", "v-yachtdeck", "v-yachtsun"]);
+const PHOTO=k=>k+'.webp';
+const RELIEF=new URL('relief.webp',location.href).href;
+const LM=new URL('lm.json',location.href).href;
+/* The T-Team Reunion: everything the three designs share. One source for the plan, places, routes and lists. */
+const TT = (() => {
+  const P = {
+    dxb: [55.3657, 25.2532], barsha: [55.2005, 25.1135], home: [55.195, 24.905], alseef: [55.3038, 25.2627],
+    mall: [55.2796, 25.1975], desert: [55.62, 24.96], moe: [55.2006, 25.1181], madinat: [55.1855, 25.1335],
+    bluewaters: [55.1241, 25.0801], hatta: [56.128, 24.796], coast: [56.355, 25.07], khor: [56.3475, 25.3675],
+    marina: [55.1375, 25.0835], sea: [55.15, 25.152], hills: [55.239, 25.1023], burj: [55.27437, 25.19716], expo: [55.1507, 24.9635], fest: [55.3505, 25.2232], ramee: [55.2813, 25.1877]
+  };
+  const NAME = {
+    dxb: 'DXB Airport', barsha: 'Raising Cane’s, Al Barsha', home: 'Home · The Pulse Beachfront', alseef: 'Al Seef',
+    mall: 'Dubai Mall & Fountain', desert: 'Desert safari', moe: 'Mall of the Emirates', madinat: 'Madinat Jumeirah',
+    bluewaters: 'Bluewaters', hatta: 'Hatta Dam', coast: 'East coast', khor: 'Khor Fakkan waterfall', marina: 'Dubai Marina',
+    sea: 'Out at sea', hills: 'Dubai Hills Mall', expo: 'Expo City Dubai', fest: 'DXB Winter Festival', ramee: 'Ramee Dream Hotel Downtown'
+  };
+  const SHORT = { dxb: 'DXB', barsha: 'Al Barsha', home: 'Home', alseef: 'Al Seef', mall: 'Dubai Mall', desert: 'Desert', moe: 'Mall of the Emirates',
+    madinat: 'Madinat', bluewaters: 'Bluewaters', hatta: 'Hatta', coast: 'East coast', khor: 'Khor Fakkan', marina: 'Marina', sea: 'At sea', hills: 'Dubai Hills', expo: 'Expo City', fest: 'Festival City', ramee: 'Business Bay' };
+
+  /* Catmull-Rom so routes read as roads, not straight lines */
+  const lerp = (a, b, t) => a + (b - a) * t;
+  function cr(pts, steps = 10){
+    const out = [];
+    for (let i = 0; i < pts.length - 1; i++){
+      const p0 = pts[i - 1] || pts[i], p1 = pts[i], p2 = pts[i + 1], p3 = pts[i + 2] || p2;
+      for (let s = 0; s < steps; s++){
+        const t = s / steps, t2 = t * t, t3 = t2 * t;
+        out.push([0, 1].map(k => .5 * ((2 * p1[k]) + (-p0[k] + p2[k]) * t + (2 * p0[k] - 5 * p1[k] + 4 * p2[k] - p3[k]) * t2 + (-p0[k] + 3 * p1[k] - 3 * p2[k] + p3[k]) * t3)));
+      }
+    }
+    out.push(pts[pts.length - 1]);
+    return out;
+  }
+  function arc(a, b, bend = .18, n = 60){
+    const mx = (a[0] + b[0]) / 2, my = (a[1] + b[1]) / 2, dx = b[0] - a[0], dy = b[1] - a[1];
+    const c = [mx - dy * bend, my + dx * bend], out = [];
+    for (let i = 0; i <= n; i++){ const t = i / n; out.push([lerp(lerp(a[0], c[0], t), lerp(c[0], b[0], t), t), lerp(lerp(a[1], c[1], t), lerp(c[1], b[1], t), t)]); }
+    return out;
+  }
+  const D = (...p) => ({ m: 'drive', c: cr(p) }), B = (...p) => ({ m: 'boat', c: cr(p) });
+  const toHome = from => D(from, [55.25, 25.15], [55.24, 25.06], [55.23, 24.97], P.home);
+
+  /* pay: tf = care of Team Flores, kkb = everyone pays for their own food */
+  const DAYS = [
+    { date: 'Fri 25 Dec', long: 'Friday 25 December', title: 'Arrival night', tag: 'Christmas night', hero: 'v-landing', widget: 'arrivals',
+      sum: 'Two flights land three hours apart. We wait at Arrivals until everyone is here, then a Raising Cane’s run and Christmas at home.',
+      note: 'Keep something comfortable in your carry-on. It is a late, happy night.',
+      route: [{ m: 'fly', c: arc([58.4, 24.75], P.dxb, -.12) }, D(P.dxb, [55.33, 25.22], [55.29, 25.19], [55.25, 25.155], P.barsha), D(P.barsha, [55.185, 25.08], [55.17, 25.03], [55.18, 24.96], P.home)],
+      steps: [
+        { t: '8:30 PM', i: 'land', h: 'Nina, Paul and family land', p: 'We will be waiting for you at Arrivals in DXB. It is already 12:30 AM back home in the Philippines. Then we wait together at the airport for the second flight.', at: 'dxb', v: ['v-landing'], ph: [], light: 'night' },
+        { t: '11:30 PM', i: 'land', h: 'Anne, Honey and Enzo land', p: 'The second welcome at Arrivals. Now everyone is here, and we head out together.', at: 'dxb', v: ['v-landing2'], ph: [], light: 'night' },
+        { t: 'After midnight', i: 'food', h: 'Raising Cane’s, Al Barsha', p: 'Chicken fingers, crinkle-cut fries, Texas toast and Cane’s Sauce, from the brand’s first drive-thru in Dubai. It stays open until 4 AM.', at: 'barsha', v: ['canesfood', 'canesstore'], ph: ['canesfood', 'canesstore'], pay: 'tf', light: 'night' },
+        { t: 'Then home', i: 'gift', h: 'Home for Christmas', p: 'Back to The Pulse Beachfront for the Christmas gifts, all together.', at: 'home', v: ['v-xmas'], ph: ['gifts'], light: 'night' }
+      ] },
+    { date: 'Sat 26 Dec', long: 'Saturday 26 December', title: 'Al Seef and Dubai Mall', tag: 'Food is KKB', pay: 'kkb', hero: 'v-fountain2', widget: 'fountain',
+      sum: 'The old creek in the afternoon, then the city’s biggest mall and the fountain after dark. Food is KKB today: everyone pays for their own.',
+      note: 'Wear comfortable shoes. The Dubai Mall is enormous.',
+      route: [D(P.home, [55.24, 24.98], [55.3, 25.05], [55.33, 25.15], [55.315, 25.235], P.alseef), D(P.alseef, [55.295, 25.235], [55.285, 25.21], P.mall), toHome(P.mall)],
+      steps: [
+        { t: 'Afternoon', i: 'boat', h: 'Al Seef, Dubai Creek', p: 'A heritage quarter in Bur Dubai with wind towers, lantern-lit lanes and abras crossing the creek. We stay on foot, browsing the little shops and cafés.', at: 'alseef', v: ['v-heritage', 'v-creek'], ph: [], pay: 'kkb', facts: ['Free to walk around'], light: 'golden' },
+        { t: 'Evening', i: 'bag', h: 'The Dubai Mall', p: 'Shopping and dinner in one of the largest malls in the world, at the foot of the Burj Khalifa and beside Burj Lake.', at: 'mall', v: ['v-burj', 'v-mallin'], ph: [], pay: 'kkb', light: 'dusk' },
+        { t: 'After dark', i: 'fountain', h: 'The Dubai Fountain', p: 'Free shows every 30 minutes from 6 to 11 PM, each about five minutes long, under the 828 metre Burj Khalifa.', at: 'mall', v: ['v-fountain2', 'v-fountain'], ph: [], facts: ['Free to watch'], light: 'night' }
+      ] },
+    { date: 'Sun 27 Dec', long: 'Sunday 27 December', title: 'Hatta and Khor Fakkan', tag: 'Mountains to the sea', pay: 'tf', hero: 'hattalake', widget: 'east',
+      sum: 'Up into the Hajar Mountains for kayaks on Hatta Dam, then over to the east coast for dinner inside the Khor Fakkan waterfall.',
+      note: 'A long day on the road. Bring a light jacket and something you do not mind getting splashed in.',
+      route: [D(P.home, [55.3, 24.97], [55.44, 25.06], [55.6, 25.04], [55.78, 24.97], [55.93, 24.88], [56.04, 24.83], P.hatta),
+        D(P.hatta, [56.17, 24.84], [56.25, 24.93], [56.3, 25.0], P.coast, [56.34, 25.12], [56.35, 25.2], [56.36, 25.28], [56.355, 25.33], P.khor),
+        D(P.khor, [56.3, 25.34], [56.2, 25.3], [56.05, 25.27], [55.88, 25.27], [55.7, 25.25], [55.55, 25.2], [55.4, 25.1], [55.3, 24.98], P.home)],
+      steps: [
+        { t: 'Morning', i: 'road', h: 'The drive to Hatta', p: 'Out past the red dunes and up into the Hajar Mountains, to the mountain town on the Oman border.', at: 'hatta', v: ['v-hattaroad', 'v-hattatown'], ph: ['fujroad'], light: 'day' },
+        { t: 'Late morning', i: 'boat', h: 'Kayaks on Hatta Dam', p: 'A turquoise reservoir ringed by mountains. Kayaks, water bikes and family boats go out on the water from 7 AM to 9 PM.', at: 'hatta', v: ['hattalake'], ph: ['hattalake', 'hattakayak'], pay: 'tf', light: 'day' },
+        { t: 'Afternoon', i: 'road', h: 'Over to the east coast', p: 'Across the mountains toward Kalba and Fujairah, then up the Gulf of Oman coast.', at: 'coast', v: ['fujroad'], ph: ['fujroad'], light: 'golden' },
+        { t: 'Sunset', i: 'beach', h: 'Khor Fakkan corniche', p: 'Sharjah’s town on the Gulf of Oman, where the mountains run right down to the beach. The sun sets here at about 5:30 PM.', at: 'khor', v: ['corniche'], ph: ['corniche'], light: 'dusk' },
+        { t: 'Night', i: 'fall', h: 'Dinner at Habib Beirut', p: 'A Lebanese restaurant set inside the Khor Fakkan waterfall, looking out through the falling water to the sea. The falls are lit up after dark. Then the drive home, about two hours.', at: 'khor', v: ['khorfall'], ph: ['khorfall'], pay: 'tf', facts: ['Waterfall: free to visit'], light: 'night' }
+      ] },
+    { date: 'Mon 28 Dec', long: 'Monday 28 December', title: 'Malls, Madinat and Bluewaters', tag: 'Food is KKB', pay: 'kkb', hero: 'v-ainnight', widget: 'coast',
+      sum: 'Mall of the Emirates by day, Madinat Jumeirah in the evening, then a walk around Bluewaters. Food is KKB today: everyone pays for their own.',
+      note: 'The Festive Market at Madinat Jumeirah is announced for 4 to 27 December this year, so check before we go.',
+      route: [D(P.home, [55.2, 24.98], [55.18, 25.06], [55.19, 25.1], P.moe), D(P.moe, [55.195, 25.125], P.madinat), D(P.madinat, [55.165, 25.12], [55.14, 25.095], [55.132, 25.083], P.bluewaters), D(P.bluewaters, [55.133, 25.081], [55.145, 25.066], [55.15, 25.03], [55.168, 24.97], P.home)],
+      steps: [
+        { t: 'Afternoon', i: 'bag', h: 'Mall of the Emirates', p: 'Shopping, and a look at Ski Dubai, the indoor snow park built into the side of the mall.', at: 'moe', v: ['moe', 'ski3'], ph: ['moe', 'ski3', 'ski'], pay: 'kkb', light: 'day' },
+        { t: 'Evening', i: 'sunset', h: 'Madinat Jumeirah', p: 'An Arabian-style souk on waterways, facing the Burj Al Arab, dressed up for the festive season.', at: 'madinat', v: ['v-burjalarab', 'souk'], ph: ['souk', 'madinat'], pay: 'kkb', facts: ['Festive Market: 4 to 27 Dec'], light: 'dusk' },
+        { t: 'Night', i: 'wheel', h: 'A walk around Bluewaters', p: 'Along the island waterfront under Ain Dubai, the 250 metre wheel. The wheel itself was closed at last check, so this is a walk, not a ride.', at: 'bluewaters', v: ['v-ainnight'], ph: [], pay: 'kkb', facts: ['Free to walk around'], light: 'night' }
+      ] },
+    { date: 'Tue 29 Dec', long: 'Tuesday 29 December', title: 'Dunes, then the Winter Festival', tag: 'Desert morning', hero: 'v-dunes', widget: 'desert',
+      sum: 'A morning in the red dunes, a swim or a rest at home, then the DXB Winter Festival and a night in together.',
+      note: 'The dune drive is bumpy. Keep breakfast light, wear shoes that can take sand, and bring a warm layer for the night.',
+      route: [D(P.home, [55.3, 24.95], [55.45, 24.97], P.desert), D(P.desert, [55.45, 24.97], [55.3, 24.95], P.home), D(P.home, [55.24, 24.98], [55.3, 25.05], [55.33, 25.15], [55.345, 25.2], P.fest), D(P.fest, [55.335, 25.19], [55.31, 25.12], [55.27, 25.04], [55.23, 24.97], P.home)],
+      steps: [
+        { t: 'Morning', i: 'dune', h: 'Desert safari', p: 'Dune bashing in a 4x4, sandboarding and a camel ride, out where the city gives way to red sand. Morning safaris usually run from about 8 AM to 1 PM, with pickup from home.', at: 'desert', v: ['v-dunes', 'v-camels'], ph: ['dunecar', 'camels'], pay: 'tf', light: 'day' },
+        { t: 'Afternoon', i: 'swim', h: 'Swim or rest at home', p: 'Back to The Pulse Beachfront to wash off the sand. A swim at the clubhouse pool or the lagoon beach, or a nap before the night out.', at: 'home', v: ['v-pool'], ph: [], light: 'golden' },
+        { t: 'Evening', i: 'tree', h: 'DXB Winter Festival', p: 'A new winter festival on the waterfront beside Dubai Festival City Mall: a European-style Christmas market, a giant Christmas tree, Santa’s Grotto, a funfair and parades.', at: 'fest', v: ['v-carousel', 'v-xmkt'], ph: ['gifts'], pays: [['tf', 'Entrance: care of Team Flores'], ['kkb', 'Food there: KKB']], facts: ['Open 4 PM to midnight'], light: 'night' },
+        { t: 'Night', i: 'glass', h: 'Bonding at home', p: 'Back home for dinner, stories and a long family catch-up.', at: 'home', v: ['v-feast', 'v-wine'], ph: [], light: 'night' }
+      ] },
+    { date: 'Wed 30 Dec', long: 'Wednesday 30 December', title: 'Yacht party', tag: '3 PM to 9 PM', hero: 'v-yachtsun', widget: 'yacht',
+      sum: 'Pickup from home at 3 PM, four hours on the water from 4 PM into sunset, then home by 9 PM where the party continues.',
+      note: 'Dress code: a beach outfit for the afternoon, then change into a night outfit. It is winter and it gets cold on the water.',
+      route: [D(P.home, [55.17, 24.98], [55.15, 25.05], [55.14, 25.072], P.marina), B(P.marina, [55.12, 25.09], [55.1, 25.11], [55.105, 25.14], [55.13, 25.155], P.sea), B(P.sea, [55.16, 25.13], [55.145, 25.1], P.marina), D(P.marina, [55.15, 25.03], [55.168, 24.97], P.home)],
+      steps: [
+        { t: '3:00 PM', i: 'yacht', h: 'Pickup, then all aboard', p: 'Pickup from home at 3 PM. The yacht party runs from 4 to 8 PM out of Dubai Marina, with a buffet and liquor on board. Any extra water activities are KKB.', at: 'marina', v: ['v-yachtdeck'], ph: ['yacht'], pays: [['tf', 'Buffet and liquor: care of Team Flores'], ['kkb', 'Extra water activities: KKB']], facts: ['Afternoon: beach outfit'], light: 'golden' },
+        { t: 'About 5:40 PM', i: 'sunset', h: 'Sunset on deck', p: 'The sun sets at about 5:40 PM on 30 December. It is winter and it gets cold on the water after dark, so this is the time to change into your night outfit.', at: 'sea', v: ['v-yachtsun'], ph: ['marinanight'], facts: ['Night: change outfits'], light: 'dusk' },
+        { t: '9:00 PM', i: 'glass', h: 'Home, and the party continues', p: 'Back ashore at 8 PM and home to The Pulse Beachfront by 9 PM to keep the drinks going.', at: 'home', v: ['v-cheers'], ph: [], light: 'night' }
+      ] },
+    { date: 'Thu 31 Dec', long: 'Thursday 31 December', title: 'A slow day, then New Year’s Eve', tag: 'New Year’s Eve', hero: 'v-fireworks', widget: 'nye',
+      sum: 'Swimming and time together at home, then a New Year’s Eve buffet in Business Bay and the Burj Khalifa fireworks at midnight.',
+      note: 'Pack a New Year’s Eve outfit. Downtown gets very busy tonight, so we set off in good time.',
+      route: [D(P.home, [55.24, 24.98], [55.27, 25.06], [55.285, 25.15], P.ramee), D(P.ramee, [55.27, 25.15], [55.25, 25.06], [55.22, 24.97], P.home)],
+      steps: [
+        { t: 'Daytime', i: 'swim', h: 'Swimming and bonding at home', p: 'An easy day at The Pulse Beachfront: the pool, the lagoon and time together before the big night.', at: 'home', v: ['v-pool', 'v-cheers'], ph: [], light: 'day' },
+        { t: '8:00 PM', i: 'food', h: 'Buffet at Ramee Dream Hotel', p: 'New Year’s Eve dinner at Ramee Dream Hotel Downtown, across from Bay Square in Business Bay, with views of the Burj Khalifa.', at: 'ramee', v: ['v-burj'], ph: [], pay: 'tf', light: 'night' },
+        { t: 'Midnight', i: 'spark', h: 'Burj Khalifa fireworks', p: 'At 11:59 PM the countdown runs down the tower, then fireworks, drones and light projections welcome 2027.', at: 'ramee', v: ['v-fireworks'], ph: ['nyeburj'], fw: true, light: 'night' }
+      ] },
+    { date: 'Fri 1 Jan', long: 'Friday 1 January', title: 'Last errands, then home 😢', tag: 'Fly home', hero: 'v-window', widget: 'end',
+      sum: 'Last-minute shopping at Dubai Hills Mall, final hugs, then flights home to the Philippines.',
+      note: 'Leave room in your suitcase for everything you take home.',
+      route: [D(P.home, [55.24, 24.98], [55.245, 25.06], P.hills), D(P.hills, [55.28, 25.12], [55.33, 25.17], [55.37, 25.2], P.dxb), { m: 'fly', c: arc(P.dxb, [58.6, 24.6], .14) }],
+      steps: [
+        { t: 'Morning', i: 'bag', h: 'Last errands at Dubai Hills Mall', p: 'Last-minute errands and shopping before the flight.', at: 'hills', v: ['v-xmasmall', 'v-bags'], ph: ['hills'], light: 'day' },
+        { t: 'Then', i: 'takeoff', h: 'Flights home', p: 'Final hugs at DXB. Send a message to the family chat when you land.', at: 'dxb', v: ['v-window', 'v-wing'], ph: [], light: 'day' }
+      ] }
+  ];
+
+  const FAM = {
+    f1: { name: 'Nina, Paul & Family', short: 'Nina, Paul and family', land: '8:30 PM', t: Date.UTC(2026, 11, 25, 16, 30),
+      members: ['Nina', 'Paul', 'Nathalie', 'Keasha', 'Kates', 'Nathan', 'Ollie', 'Niana', 'Katkat'], age: ['a', 'a', 't', 't', 't', 'k', 'd', 'd', null],
+      seats: ['30B', '30D', '31A', '31B', '31C', '30E', '30A', '30C', null], col: '#ff8a4c' },
+    f2: { name: 'Anne, Honey & Enzo', short: 'Anne, Honey and Enzo', land: '11:30 PM', t: Date.UTC(2026, 11, 25, 19, 30),
+      members: ['Anne', 'Honey', 'Enzo'], age: ['a', 'a', 'a'], seats: ['31A', '31B', '31C'], col: '#5fc4c0' }
+  };
+  const AGE = { a: 'Adult', t: 'Teen', k: 'Kid', d: 'Toddler' };
+  const PAY = { tf: 'Care of Team Flores', kkb: 'KKB for food' };
+  const PACK = [
+    ['swim', 'Swimwear', 'Clubhouse pool and lagoon'], ['beach', 'A beach outfit', 'Yacht party, afternoon'], ['night', 'A night outfit', 'Yacht party, after sunset'], ['layer', 'A warm layer', 'Desert morning, nights out and on the water'],
+    ['shoes', 'Comfortable walking shoes', 'Al Seef and the malls'], ['sand', 'Shoes that can take sand', 'Desert safari'], ['nye', 'A New Year’s Eve outfit', 'Dinner and fireworks, 31 December'],
+    ['sun', 'Sunglasses and sunscreen', 'Desert and yacht'], ['plug', 'Type G plug adapter', 'UAE sockets'], ['wallet', 'Your wallet', 'For KKB meals'], ['space', 'Room in your suitcase', 'For the flight home']
+  ];
+  const T_START = Date.UTC(2026, 11, 24, 20, 0), T_END = Date.UTC(2027, 0, 1, 20, 0);
+  return { P, NAME, SHORT, DAYS, FAM, AGE, PAY, PACK, T_START, T_END, cr, arc };
+})();
+
+/* Shared engine for all three designs: family check-in, clocks, intro stages, scroll tracking, play mode, packing list and the map. */
+const Core = (() => {
+  const $ = (s, el = document) => el.querySelector(s), $$ = (s, el = document) => [...el.querySelectorAll(s)];
+  const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const pad = n => String(n).padStart(2, '0');
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const store = { get(k){ try { return localStorage.getItem(k); } catch (e) { return null; } }, set(k, v){ try { localStorage.setItem(k, v); } catch (e) {} } };
+
+  /* ---------- photos: every photo lives once, as a CSS variable --p-<key> ---------- */
+  const imgCache = {};
+  const img = k => typeof PHOTO === 'function' ? PHOTO(k) : (imgCache[k] || (imgCache[k] = getComputedStyle(document.documentElement).getPropertyValue('--p-' + k).trim().replace(/^url\(["']?|["']?\)$/g, '')));
+  const bg = k => typeof PHOTO === 'function' ? `background-image:url(${PHOTO(k)})` : `background-image:var(--p-${k})`;
+
+  /* ---------- family ---------- */
+  let fam = store.get('tt-fam'); if (!TT.FAM[fam]) fam = null;
+  const famCbs = [];
+  const family = () => fam;
+  function setFamily(f){ fam = f; store.set('tt-fam', f); famCbs.forEach(cb => cb(f)); renderWho(); tick(true); }
+  const onFamily = cb => famCbs.push(cb);
+  function renderWho(){
+    const F = TT.FAM[fam]; if (!F) return;
+    $$('[data-who]').forEach(w => { w.innerHTML = `<span class="who-dot" style="--c:${F.col}"></span><span class="who-t"><b>${esc(F.name)}</b> logged in</span><button type="button" class="who-sw" data-replay>Switch</button>`; w.hidden = false; });
+  }
+
+  /* ---------- clocks ---------- */
+  const landT = () => (TT.FAM[fam] || TT.FAM.f1).t;
+  function dayIndex(now){ const d = new Date(now + 4 * 3600e3); const start = Date.UTC(2026, 11, 25); return Math.floor((Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate()) - start) / 864e5); }
+  let lastMode = '';
+  function tick(force){
+    const now = Date.now(), L = landT();
+    let mode, html;
+    if (now < L){
+      const ms = L - now, v = [Math.floor(ms / 864e5), Math.floor(ms / 36e5) % 24, Math.floor(ms / 6e4) % 60, Math.floor(ms / 1e3) % 60];
+      mode = 'count';
+      $$('[data-clock]').forEach(c => {
+        if (c.dataset.mode !== 'count' || force){ c.dataset.mode = 'count'; c.innerHTML = `<span class="ck-l">Landing in</span><span class="ck-v">${['d', 'h', 'm', 's'].map((u, i) => `<span class="ck-u"><b data-u="${u}">${i ? pad(v[i]) : v[i]}</b><i>${u}</i></span>`).join('')}</span>`; }
+        ['d', 'h', 'm', 's'].forEach((u, i) => { const b = c.querySelector(`[data-u="${u}"]`); const t = i ? pad(v[i]) : String(v[i]); if (b && b.textContent !== t){ b.textContent = t; if (!RM){ b.classList.remove('tk'); void b.offsetWidth; b.classList.add('tk'); } } });
+      });
+    } else {
+      const i = dayIndex(now);
+      if (now < TT.T_END && i >= 0 && i < 8){ mode = 'day' + i; html = `<span class="ck-l">Today</span><span class="ck-v ck-text">Day ${i + 1} · ${esc(TT.DAYS[i].title)}</span>`; }
+      else { mode = 'after'; html = `<span class="ck-l">The T-Team</span><span class="ck-v ck-text">Until next time</span>`; }
+      $$('[data-clock]').forEach(c => { if (c.dataset.mode !== mode || force){ c.dataset.mode = mode; c.innerHTML = html; } });
+    }
+    lastMode = mode;
+    const fmt = (off) => { const d = new Date(now + off * 3600e3), h = d.getUTCHours(); return `${(h % 12) || 12}:${pad(d.getUTCMinutes())} ${h < 12 ? 'AM' : 'PM'}`; };
+    const a = $('#clk-dxb'), b = $('#clk-ph'); if (a) a.textContent = fmt(4); if (b) b.textContent = fmt(8);
+    $$('[data-arr]').forEach(r => { const t = TT.FAM[r.dataset.arr].t, ms = t - now; const s = r.querySelector('.arr-s');
+      if (s) s.textContent = ms > 0 ? (ms > 864e5 ? `In ${Math.floor(ms / 864e5)} days` : ms > 36e5 ? `In ${Math.floor(ms / 36e5)} hours` : 'Landing soon') : (now < TT.T_END ? 'Landed' : 'Home again'); });
+  }
+
+  /* ---------- intro: pick a family, then the skin's stages ---------- */
+  let introCfg = null, stageI = -1, stageT = 0, introOpen = false;
+  function intro(cfg){
+    introCfg = cfg;
+    document.addEventListener('click', e => {
+      const p = e.target.closest('[data-pick]'); if (p && introOpen){ e.preventDefault(); setFamily(p.dataset.pick); playStages(); return; }
+      if (e.target.closest('[data-replay]')){ e.preventDefault(); openIntro(); return; }
+      if (e.target.closest('[data-skip]') && introOpen && fam){ e.preventDefault(); closeIntro(); return; }
+      if (e.target.closest('[data-next]') && introOpen && stageI >= 0){ e.preventDefault(); nextStage(); }
+    });
+    addEventListener('keydown', e => { if (introOpen && e.key === 'Escape' && fam && stageI >= 0) closeIntro(); });
+    openIntro();
+  }
+  function shell(){
+    const el = $('#intro');
+    el.innerHTML = `<div class="in-bar"><span class="brand"><i>T</i><span>The T-Team Reunion</span></span>
+      <ol class="in-prog" aria-hidden="true">${introCfg.stages.map(s => `<li data-s="${s.id}"><span>${s.label}</span></li>`).join('')}</ol>
+      <button type="button" class="in-skip" data-skip hidden>Skip intro</button></div>
+      <div class="in-stage" aria-live="polite"></div><button type="button" class="in-next" data-next hidden>Next</button>`;
+    return el;
+  }
+  function openIntro(){
+    const el = shell(); introOpen = true; stageI = -1; clearTimeout(stageT);
+    document.documentElement.classList.add('intro-open'); el.hidden = false; el.classList.remove('out');
+    $('.in-stage', el).innerHTML = introCfg.pick(TT.FAM, fam);
+    introCfg.onPick && introCfg.onPick($('.in-stage', el));
+    Player.stop();
+  }
+  function playStages(){ stageI = -1; $('.in-skip').hidden = false; $('.in-next').hidden = false; nextStage(); }
+  function nextStage(){
+    clearTimeout(stageT); stageI++;
+    const st = introCfg.stages[stageI];
+    if (!st){ closeIntro(); return; }
+    $$('.in-prog li').forEach((li, i) => { li.classList.toggle('done', i < stageI); li.classList.toggle('on', i === stageI); });
+    const box = $('.in-stage'); box.innerHTML = `<div class="ist ist-${st.id}">${st.html(TT.FAM[fam], fam)}</div>`;
+    const node = box.firstChild; requestAnimationFrame(() => node.classList.add('in'));
+    st.enter && st.enter(node, TT.FAM[fam], fam);
+    stageT = setTimeout(nextStage, RM ? Math.min(st.ms, 2500) : st.ms);
+  }
+  function closeIntro(){
+    clearTimeout(stageT); introOpen = false; stageI = -1;
+    const el = $('#intro'); el.classList.add('out');
+    document.documentElement.classList.remove('intro-open');
+    setTimeout(() => { el.hidden = true; el.innerHTML = ''; }, RM ? 0 : 900);
+    introCfg.onClose && introCfg.onClose(fam);
+    steps.refresh();
+  }
+
+  /* ---------- scroll tracking: the step under the focus line is the active one ---------- */
+  const steps = (() => {
+    let list = [], cur = null, curDay = -1, raf = 0, focusFrac = .5;
+    const subs = { step: [], day: [] };
+    function collect(){ list = $$('[data-step]'); }
+    function pick(){
+      const fy = innerHeight * focusFrac; let best = null, bd = 1e9;
+      for (const el of list){
+        if (!el.offsetParent && el.getClientRects().length === 0) continue;
+        const r = el.getBoundingClientRect(); if (r.bottom < 0 || r.top > innerHeight) continue;
+        if (r.top <= fy && r.bottom >= fy){ best = el; break; }
+        const d = Math.min(Math.abs(r.top - fy), Math.abs(r.bottom - fy)); if (d < bd){ bd = d; best = el; }
+      }
+      return best;
+    }
+    function evalNow(){
+      raf = 0; if (introOpen) return;
+      const el = pick(); if (!el || el === cur) return;
+      cur = el; const d = +el.dataset.d, k = +el.dataset.k;
+      $$('[data-step].on').forEach(x => x !== el && x.classList.remove('on')); el.classList.add('on');
+      if (d !== curDay){ curDay = d; subs.day.forEach(f => f(d)); $$('[data-goto]').forEach(b => b.setAttribute('aria-current', String(+b.dataset.goto === d))); }
+      subs.step.forEach(f => f(d, k, el));
+    }
+    const req = () => { if (!raf) raf = requestAnimationFrame(evalNow); };
+    addEventListener('scroll', req, { passive: true }); addEventListener('resize', () => { req(); });
+    return { onStep: f => subs.step.push(f), onDay: f => subs.day.push(f), refresh(){ collect(); cur = null; req(); }, set focus(v){ focusFrac = v; }, get day(){ return curDay; }, get el(){ return cur; } };
+  })();
+  document.addEventListener('click', e => {
+    const g = e.target.closest('[data-goto]'); if (!g) return;
+    e.preventDefault(); Player.stop();
+    const t = document.getElementById('day-' + (+g.dataset.goto + 1)); if (t) t.scrollIntoView({ behavior: RM ? 'auto' : 'smooth', block: 'start' });
+  });
+
+  /* ---------- play mode: glide through the steps on its own ---------- */
+  const Player = (() => {
+    let on = false, idx = 0, items = [], t = 0, dwell = 4800, ui;
+    function mk(){ ui = document.createElement('div'); ui.className = 'player'; ui.hidden = true; ui.innerHTML = `<span class="pl-dot"></span><span class="pl-t"></span><button type="button" class="pl-x">Stop</button>`; document.body.appendChild(ui); ui.querySelector('.pl-x').onclick = stop; }
+    function start(day){
+      if (!ui) mk();
+      items = $$('[data-step]').filter(el => +el.dataset.d >= 0 && (day == null || +el.dataset.d === day)); if (!items.length) return;
+      on = true; idx = 0; ui.hidden = false; document.documentElement.classList.add('playing'); go();
+    }
+    function go(){
+      if (!on) return; const el = items[idx]; if (!el){ stop(); return; }
+      const d = +el.dataset.d, k = +el.dataset.k, D = TT.DAYS[d];
+      ui.querySelector('.pl-t').textContent = `Day ${d + 1} · ${k < 0 ? D.title : D.steps[k].h}`;
+      programmatic = Date.now();
+      el.scrollIntoView({ behavior: RM ? 'auto' : 'smooth', block: 'center' });
+      clearTimeout(t); t = setTimeout(() => { idx++; go(); }, dwell + (k < 0 ? 600 : 0));
+    }
+    let programmatic = 0;
+    function stop(){ if (!on) return; on = false; clearTimeout(t); if (ui) ui.hidden = true; document.documentElement.classList.remove('playing'); }
+    const userStop = () => { if (on && Date.now() - programmatic > 120) stop(); };
+    addEventListener('wheel', userStop, { passive: true }); addEventListener('touchstart', userStop, { passive: true });
+    addEventListener('keydown', e => { if (on && ['ArrowDown', 'ArrowUp', 'PageDown', 'PageUp', 'Escape', ' ', 'Home', 'End'].includes(e.key)) stop(); });
+    document.addEventListener('click', e => { const b = e.target.closest('[data-play]'); if (b){ e.preventDefault(); const d = b.dataset.play; on ? stop() : start(d === '' || d == null ? null : +d); } });
+    return { start, stop, set dwell(v){ dwell = v; }, get on(){ return on; } };
+  })();
+
+  /* ---------- shared blocks the skins drop into their pages ---------- */
+  const payTag = (k, l) => k ? `<span class="pay pay-${k}">${l || TT.PAY[k]}</span>` : '';
+  const facts = f => (f || []).map(x => `<span class="fact">${esc(x)}</span>`).join('');
+  function headerHTML(){
+    return `<header class="hdr" id="top"><div class="hdr-in">
+      <a class="brand" href="#top" aria-label="The T-Team Reunion, back to top"><i>T</i><span>The T-Team Reunion</span></a>
+      <div class="clock" data-clock role="timer" aria-live="off"></div>
+      <nav class="dnav" aria-label="Days">${TT.DAYS.map((d, i) => { const [w, n, m] = d.date.split(' '); return `<button type="button" data-goto="${i}" aria-label="Day ${i + 1}, ${esc(d.long)}"><b>${n} ${m}</b><small>${w}</small></button>`; }).join('')}</nav>
+      <div class="who" data-who hidden></div>
+      <button type="button" class="btn-play" data-play>Play the week</button>
+    </div></header>`;
+  }
+  function arrivalsHTML(){
+    return `<div class="arr" role="table" aria-label="Arrivals at DXB, Friday 25 December">${Object.entries(TT.FAM).map(([k, F]) => `<div class="arr-r" role="row" data-arr="${k}">
+      <span class="arr-time" role="cell">${F.land}</span><span class="arr-who" role="cell"><b>${esc(F.name)}</b><small>Manila to Dubai · ${F.members.length} passengers</small></span><span class="arr-s" role="cell"></span></div>`).join('')}</div>`;
+  }
+  function essentialsHTML(){
+    return `<div class="ess-grid">
+      <div class="ess"><p class="k">Weather</p><p class="v">26° / 16°</p><p>Average December high and low in °C. The sea sits around 23°C, and nights on the water feel colder.</p></div>
+      <div class="ess"><p class="k">Time</p><div class="clk"><div><b id="clk-dxb">--:--</b><span>Dubai</span></div><div><b id="clk-ph">--:--</b><span>Philippines</span></div></div><p>Dubai is 4 hours behind home.</p></div>
+      <div class="ess"><p class="k">Power</p><p class="v">Type G</p><p>Three-pin, UK-style sockets at 230V. Bring an adapter for Philippine plugs.</p></div>
+      <div class="ess"><p class="k">Who pays</p><p class="v pays">${payTag('tf')}${payTag('kkb')}</p><p>Lunch is a buffet at the Flores house every day, and transport for the 7 days is care of Team Flores. KKB is for food. Cards work almost everywhere; keep a little cash for small stalls.</p></div>
+    </div>`;
+  }
+  function packHTML(){
+    return `<div class="pack"><div class="pack-hd"><svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="52" class="ring-bg"/><circle cx="60" cy="60" r="52" class="ring-fg" id="ring-fg" transform="rotate(-90 60 60)"/></svg>
+      <div><h3>Packing list</h3><p><b id="pack-n">0</b> of ${TT.PACK.length} packed. Your ticks are saved on this device.</p></div></div>
+      <ul class="pack-l">${TT.PACK.map(([k, h, w]) => `<li><label><input type="checkbox" data-pack="${k}"><span class="box" aria-hidden="true"></span><span><b>${esc(h)}</b><small>${esc(w)}</small></span></label></li>`).join('')}</ul></div>`;
+  }
+  function initPack(){
+    let st = {}; try { st = JSON.parse(store.get('tt-pack') || '{}') || {}; } catch (e) {}
+    const upd = () => { const n = $$('[data-pack]').filter(c => c.checked).length, ring = $('#ring-fg'); $('#pack-n').textContent = n; if (ring){ const L = 2 * Math.PI * 52; ring.style.strokeDasharray = L; ring.style.strokeDashoffset = L * (1 - n / TT.PACK.length); } };
+    $$('[data-pack]').forEach(c => { c.checked = !!st[c.dataset.pack]; c.addEventListener('change', () => { st[c.dataset.pack] = c.checked; store.set('tt-pack', JSON.stringify(st)); upd(); }); });
+    upd();
+  }
+  function footerHTML(){
+    return `<footer class="foot"><div class="foot-in">
+      <div class="foot-top"><a class="brand" href="#top"><i>T</i><span><b>The T-Team Reunion</b><small>Dubai · 25 Dec 2026 to 1 Jan 2027</small></span></a><div class="clock" data-clock></div></div>
+      <div class="foot-bot"><span>With love from Dubai South. Plans may shift slightly; the family chat always has the latest.</span>
+      <span class="foot-act"><button type="button" class="lnk" data-replay>Replay the boarding</button><button type="button" class="lnk" id="cred-btn" aria-expanded="false" aria-controls="credits">Photo credits</button></span></div>
+      <p class="credits" id="credits" hidden>${typeof FOOTAGE !== 'undefined' ? `Video footage licensed from Artlist: ${FOOTAGE.map(f => `${esc(f.t)} by ${esc(f.by)}`).join('; ')}. ` : ''}Photos via Wikimedia Commons, resized: ${Object.values(CREDITS).map(c => `${esc(c.t.replace(/\.(jpe?g|png)$/i, ''))} by ${esc(c.by)} (${esc(c.lic)})`).join('; ')}.</p>
+    </div></footer>`;
+  }
+  document.addEventListener('click', e => { const b = e.target.closest('#cred-btn'); if (!b) return; const c = $('#credits'); c.hidden = !c.hidden; b.setAttribute('aria-expanded', String(!c.hidden)); });
+
+  /* ---------- the map (MapLibre with the baked relief; flat fallback without WebGL) ---------- */
+  const MapKit = (() => {
+    const BOUNDS = [[54.55, 26.25], [56.85, 26.25], [56.85, 24.35], [54.55, 24.35]];
+    let map, ok = false, o = {}, el, queue = [], markers = {}, cards = [], anim = 0, dayCur = -1, fb = null, tok = 0;
+    const fc = f => ({ type: 'FeatureCollection', features: f });
+    const line = (c, m) => ({ type: 'Feature', properties: { m }, geometry: { type: 'LineString', coordinates: c } });
+    const circ = (c, r) => { const pts = []; for (let i = 0; i <= 20; i++){ const a = i / 20 * Math.PI * 2; pts.push([c[0] + r * Math.cos(a) / Math.cos(c[1] * Math.PI / 180), c[1] + r * Math.sin(a)]); } return pts; };
+    const lenOf = c => c.reduce((a, p, i) => i ? a + Math.hypot(p[0] - c[i - 1][0], p[1] - c[i - 1][1]) : 0, 0);
+    function partial(c, L){ let acc = 0; const out = [c[0]]; for (let i = 1; i < c.length; i++){ const d = Math.hypot(c[i][0] - c[i - 1][0], c[i][1] - c[i - 1][1]); if (acc + d >= L){ const t = (L - acc) / d; out.push([c[i - 1][0] + (c[i][0] - c[i - 1][0]) * t, c[i - 1][1] + (c[i][1] - c[i - 1][1]) * t]); return out; } acc += d; out.push(c[i]); } return out; }
+    const stopsOf = i => [...new Set(TT.DAYS[i].steps.map(s => s.at).filter(Boolean))];
+    const webgl = () => { try { const c = document.createElement('canvas'); return !!(c.getContext('webgl2') || c.getContext('webgl')); } catch (e) { return false; } };
+    function init(container, opts){
+      el = container; o = Object.assign({ pitch: 55, interactive: true, cards: false, light: null }, opts);
+      if (typeof maplibregl === 'undefined' || !webgl()) return fallback();
+      try {
+        map = new maplibregl.Map({ container: el, attributionControl: false, interactive: o.interactive, dragRotate: o.interactive, pitchWithRotate: false, center: [55.55, 25.05], zoom: 8.2, pitch: o.pitch, bearing: 0, maxPitch: 78, fadeDuration: 0,
+          style: { version: 8, sources: {}, layers: [{ id: 'bg', type: 'background', paint: { 'background-color': o.bg || '#0d2433' } }] } });
+      } catch (e) { return fallback(); }
+      if (o.interactive){ map.scrollZoom.disable(); map.touchZoomRotate.disableRotation(); map.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'bottom-right'); }
+      map.on('error', () => {});
+      map.on('load', () => {
+        map.addSource('relief', { type: 'image', url: RELIEF, coordinates: BOUNDS });
+        map.addLayer({ id: 'relief', type: 'raster', source: 'relief', paint: Object.assign({ 'raster-fade-duration': 0 }, o.relief || {}) });
+        map.addSource('ghost', { type: 'geojson', data: fc([]) });
+        map.addSource('route', { type: 'geojson', data: fc([]), lineMetrics: true });
+        map.addSource('beams', { type: 'geojson', data: fc([]) });
+        map.addSource('lm', { type: 'geojson', data: o.landmarks || fc([{ type: 'Feature', properties: { h: 1700 }, geometry: { type: 'Polygon', coordinates: [circ(TT.P.burj, .0016)] } }]) });
+        map.addLayer({ id: 'ghost', type: 'line', source: 'ghost', layout: { 'line-cap': 'round', 'line-join': 'round' }, paint: { 'line-color': o.ghost || '#ffffff', 'line-width': 1.6, 'line-opacity': .35, 'line-dasharray': [2, 2] } });
+        map.addLayer({ id: 'glow', type: 'line', source: 'route', layout: { 'line-cap': 'round', 'line-join': 'round' }, paint: { 'line-color': o.glow || '#ffb45e', 'line-width': 12, 'line-blur': 9, 'line-opacity': .5 } });
+        map.addLayer({ id: 'line', type: 'line', source: 'route', filter: ['==', ['get', 'm'], 'drive'], layout: { 'line-cap': 'round', 'line-join': 'round' }, paint: { 'line-color': o.line || '#fff4e2', 'line-width': 3.2 } });
+        map.addLayer({ id: 'line2', type: 'line', source: 'route', filter: ['!=', ['get', 'm'], 'drive'], layout: { 'line-cap': 'round', 'line-join': 'round' }, paint: { 'line-color': o.line || '#fff4e2', 'line-width': 2.6, 'line-dasharray': [1.2, 1.6] } });
+        map.addLayer({ id: 'lm', type: 'fill-extrusion', source: 'lm', paint: { 'fill-extrusion-color': ['coalesce', ['get', 'c'], o.lm || '#d9e4ee'], 'fill-extrusion-height': ['get', 'h'], 'fill-extrusion-base': ['coalesce', ['get', 'b'], 0], 'fill-extrusion-opacity': .92, 'fill-extrusion-vertical-gradient': true } });
+        map.addLayer({ id: 'beams', type: 'fill-extrusion', source: 'beams', paint: { 'fill-extrusion-color': o.beam || '#ffc77a', 'fill-extrusion-height': ['get', 'h'], 'fill-extrusion-opacity': .8 } });
+        Object.keys(TT.NAME).forEach(id => { if (!TT.P[id]) return; const m = document.createElement('div'); m.className = 'mk'; m.innerHTML = `<i></i><span>${esc(TT.SHORT[id])}</span>`; markers[id] = new maplibregl.Marker({ element: m, anchor: 'center' }).setLngLat(TT.P[id]).addTo(map); });
+        (o.labels || []).forEach(L => { const e = document.createElement('div'); e.className = 'pl ' + (L.cls || ''); e.textContent = L.n; new maplibregl.Marker({ element: e, anchor: 'center' }).setLngLat(L.c).addTo(map); });
+        ok = true; queue.splice(0).forEach(f => f());
+        o.onReady && o.onReady();
+      });
+      new ResizeObserver(() => map && map.resize()).observe(el);
+    }
+    const later = f => ok ? f() : queue.push(f);
+    function setMarkers(ids, hi){ Object.entries(markers).forEach(([id, m]) => { const e = m.getElement(); e.classList.toggle('on', ids.includes(id)); e.classList.toggle('hi', id === hi); }); }
+    function drawDay(i, upTo = 1, animate = true){
+      const segs = TT.DAYS[i].route, total = segs.reduce((a, s) => a + lenOf(s.c), 0), target = total * upTo, my = ++tok;
+      cancelAnimationFrame(anim);
+      const t0 = performance.now(), from = map.__drawn && map.__drawnDay === i ? map.__drawn : 0, D = RM || !animate ? 0 : Math.min(2600, 900 + Math.abs(target - from) / total * 2200);
+      const step = t => {
+        if (my !== tok) return;
+        const k = D ? Math.min(1, (t - t0) / D) : 1, e = 1 - Math.pow(1 - k, 3), L = from + (target - from) * e;
+        let left = L; const feats = [];
+        for (const s of segs){ if (left <= 0) break; const sl = lenOf(s.c); feats.push(line(left >= sl ? s.c : partial(s.c, left), s.m)); left -= sl; }
+        map.getSource('route').setData(fc(feats)); map.__drawn = L; map.__drawnDay = i;
+        if (k < 1) anim = requestAnimationFrame(step);
+      };
+      anim = requestAnimationFrame(step);
+    }
+    function beams(ids){ map.getSource('beams').setData(fc(ids.filter(id => TT.P[id]).map(id => ({ type: 'Feature', properties: { h: id === 'home' ? 1400 : 2400 }, geometry: { type: 'Polygon', coordinates: [circ(TT.P[id], .0035)] } })))); }
+    function boundsOf(pts){ const b = new maplibregl.LngLatBounds(pts[0], pts[0]); pts.forEach(p => b.extend(p)); return b; }
+    function padding(){ const w = el.clientWidth, h = el.clientHeight, p = o.pad ? o.pad(w, h) : null; return p || { top: h * .22, bottom: h * .14, left: w * .12, right: w * .12 }; }
+    function day(i, opt = {}){
+      if (fb) return fbDay(i);
+      later(() => {
+        dayCur = i; clearCards();
+        const ids = stopsOf(i); setMarkers(ids); beams(ids);
+        map.getSource('ghost').setData(fc(TT.DAYS[i].route.map(s => line(s.c, s.m))));
+        drawDay(i, opt.upTo == null ? 1 : opt.upTo, opt.animate !== false);
+        if (opt.fly !== false){
+          const pts = ids.map(id => TT.P[id]); TT.DAYS[i].route.forEach(s => { if (s.m !== 'fly') s.c.forEach((p, k) => k % 6 || pts.push(p)); });
+          const cam = map.cameraForBounds(boundsOf(pts), { padding: padding() });
+          if (cam) map.flyTo({ center: cam.center, zoom: Math.min(cam.zoom, 10.6), pitch: opt.pitch ?? o.pitch, bearing: opt.bearing ?? (o.bearingFor ? o.bearingFor(i) : 0), duration: RM ? 0 : (opt.duration || 2400), essential: true });
+        }
+        if (o.light) tint(opt.light || 'day');
+      });
+    }
+    function stepTo(i, k, opt = {}){
+      if (fb) return fbDay(i, TT.DAYS[i].steps[k] && TT.DAYS[i].steps[k].at);
+      later(() => {
+        const s = TT.DAYS[i].steps[k]; if (!s) return;
+        if (dayCur !== i){ dayCur = i; const ids = stopsOf(i); setMarkers(ids); beams(ids); map.getSource('ghost').setData(fc(TT.DAYS[i].route.map(x => line(x.c, x.m)))); map.__drawn = 0; }
+        const segs = TT.DAYS[i].route, total = segs.reduce((a, x) => a + lenOf(x.c), 0);
+        let upTo = 1;
+        if (s.at){ let acc = 0; for (const sg of segs){ acc += lenOf(sg.c); const end = sg.c[sg.c.length - 1]; if (Math.hypot(end[0] - TT.P[s.at][0], end[1] - TT.P[s.at][1]) < .02){ upTo = acc / total; break; } } }
+        if (k === TT.DAYS[i].steps.length - 1) upTo = 1;
+        drawDay(i, upTo, true);
+        setMarkers(stopsOf(i), s.at);
+        if (o.light) tint(s.light);
+        clearCards();
+        if (!s.at){ const cam = map.cameraForBounds(boundsOf([TT.P.burj, TT.P.marina, TT.P.home]), { padding: padding() }); if (cam) map.flyTo({ center: cam.center, zoom: cam.zoom, pitch: o.pitch, bearing: (o.bearingFor ? o.bearingFor(i) : 0) + k * 18, duration: RM ? 0 : 2600 }); return; }
+        const zoom = { desert: 10.4, hatta: 10.6, coast: 9.6, khor: 10.6, sea: 10.8, home: 10.6 }[s.at] || 10.9;
+        map.flyTo({ center: TT.P[s.at], zoom: Math.min(zoom, opt.maxZoom || o.maxZoom || 11), pitch: opt.pitch ?? Math.min(72, o.pitch + 10), bearing: (o.bearingFor ? o.bearingFor(i) : 0) + (k + 1) * 24, duration: RM ? 0 : (opt.duration || 2800), essential: true, curve: 1.3, offset: o.offset ? o.offset() : [0, 0] });
+        if ((typeof o.cards === 'function' ? o.cards() : o.cards) && s.ph && s.ph.length){
+          const my = tok;
+          setTimeout(() => { if (my !== tok && tok - my > 1) return; clearCards(); const c = document.createElement('div'); c.className = 'pc';
+            c.innerHTML = `<figure>${s.ph.slice(0, 2).map((p, n) => `<img alt="" src="${img(p + '-s') || img(p)}" class="pc-${n}">`).join('')}<figcaption>${esc(s.h)}</figcaption></figure>`;
+            cards.push(new maplibregl.Marker({ element: c, anchor: 'bottom', offset: [0, -14] }).setLngLat(TT.P[s.at]).addTo(map)); }, RM ? 0 : 1500);
+        }
+      });
+    }
+    function overview(opt = {}){
+      if (fb) return fbDay(-1);
+      later(() => {
+        dayCur = -1; clearCards(); cancelAnimationFrame(anim); ++tok;
+        map.getSource('route').setData(fc(TT.DAYS.flatMap(d => d.route.filter(s => s.m !== 'fly').map(s => line(s.c, s.m)))));
+        map.getSource('ghost').setData(fc([])); beams([]);
+        setMarkers(Object.keys(TT.NAME).filter(id => !['coast', 'sea', 'marina'].includes(id)));
+        const pts = [TT.P.home, TT.P.hatta, TT.P.dxb, TT.P.khor, TT.P.bluewaters];
+        const cam = map.cameraForBounds(boundsOf(pts), { padding: padding() });
+        if (cam) map.flyTo({ center: cam.center, zoom: cam.zoom + (opt.zoomAdd || 0), pitch: opt.pitch ?? o.pitch, bearing: opt.bearing ?? 0, duration: RM ? 0 : 2400 });
+        if (o.light) tint('day');
+      });
+    }
+    function clearCards(){ cards.forEach(m => m.remove()); cards = []; }
+    const LIGHT = { day: [1, .05, 0], golden: [.92, .1, .06], dusk: [.68, -.1, .1], night: [.42, -.4, .14] };
+    function tint(l){ if (!map || !o.light) return; const v = LIGHT[l] || LIGHT.day; map.setPaintProperty('relief', 'raster-brightness-max', v[0]); map.setPaintProperty('relief', 'raster-saturation', v[1]); o.light(l); }
+    function spin(on){ if (!ok) return later(() => spin(on)); cancelAnimationFrame(spin.a); if (!on || RM) return; const f = () => { map.setBearing(map.getBearing() + .035); spin.a = requestAnimationFrame(f); }; spin.a = requestAnimationFrame(f); }
+
+    /* fallback: the same relief as a picture, routes drawn on top */
+    function fallback(){
+      el.classList.add('map-fb'); const W = 1000, H = 826, pj = ([lon, lat]) => [((lon - 54.55) / 2.3 * W).toFixed(1), ((26.25 - lat) / 1.9 * H).toFixed(1)];
+      el.innerHTML = `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMidYMid slice"><image href="${RELIEF}" width="${W}" height="${H}" preserveAspectRatio="none"/>
+        ${TT.DAYS.map((d, i) => `<g class="fb-d" data-i="${i}">${d.route.filter(s => s.m !== 'fly').map(s => `<path d="M${s.c.map(pj).join('L')}" fill="none" stroke="#fff4e2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>`).join('')}</g>`).join('')}
+        ${Object.keys(TT.NAME).filter(id => TT.P[id]).map(id => { const [x, y] = pj(TT.P[id]); return `<g class="fb-p" data-id="${id}" transform="translate(${x},${y})"><circle r="6" fill="#ffb45e" stroke="#fff" stroke-width="2"/><text x="10" y="4" font-size="16" fill="#fff" stroke="#000" stroke-width="3" paint-order="stroke">${esc(TT.SHORT[id])}</text></g>`; }).join('')}</svg>`;
+      fb = el; fbDay(-1);
+    }
+    function fbDay(i, at){ if (!fb) return; $$('.fb-d', fb).forEach(g => g.style.opacity = i < 0 || +g.dataset.i === i ? 1 : 0); const ids = i < 0 ? Object.keys(TT.NAME) : stopsOf(i); $$('.fb-p', fb).forEach(g => { g.style.opacity = ids.includes(g.dataset.id) ? 1 : 0; g.querySelector('circle').setAttribute('r', g.dataset.id === at ? 10 : 6); }); }
+    function project(id){ if (fb){ const W = el.clientWidth, H = el.clientHeight, s = Math.max(W / 1000, H / 826), p = TT.P[id]; if (!p) return [W / 2, H / 2]; const x = (p[0] - 54.55) / 2.3 * 1000, y = (26.25 - p[1]) / 1.9 * 826; return [W / 2 + (x - 500) * s, H / 2 + (y - 413) * s]; } if (!ok || !TT.P[id]) return [el.clientWidth / 2, el.clientHeight / 2]; const q = map.project(TT.P[id]); return [q.x, q.y]; }
+    return { init, day, step: stepTo, overview, spin, project, get ready(){ return ok; }, get map(){ return map; }, get failed(){ return !!fb; } };
+  })();
+
+  const mlState = (() => { const st = { done: false, q: [] }; const s = document.getElementById('mljs');
+    const fin = () => { if (st.done) return; st.done = true; st.q.splice(0).forEach(f => f()); };
+    if (!s || typeof maplibregl !== 'undefined') st.done = true; else { s.addEventListener('load', fin); s.addEventListener('error', fin); addEventListener('load', fin); setTimeout(fin, 15000); }
+    return st; })();
+  function whenML(cb){ if (mlState.done) cb(); else mlState.q.push(cb); }
+  function boot(){
+    tick(true); setInterval(tick, 1000); renderWho(); initPack(); steps.refresh();
+    addEventListener('load', () => steps.refresh());
+  }
+  return { whenML, $, $$, RM, pad, esc, img, bg, store, family, setFamily, onFamily, intro, steps, Player, MapKit, payTag, facts, headerHTML, arrivalsHTML, essentialsHTML, packHTML, footerHTML, boot, tick, dayIndex };
+})();
+
+/* Intro building blocks shared by the three designs: boarding passes, the manifest, the seat map and the flight bar. */
+const IntroKit = (() => {
+  const { esc } = Core;
+  const PLANE = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21.5 15.2v-1.7l-8-5V3.3a1.5 1.5 0 0 0-3 0v5.2l-8 5v1.7l8-2.5v5.4l-2 1.5v1.3l3.5-1 3.5 1v-1.3l-2-1.5v-5.4z"/></svg>';
+  function pass(k, F){
+    return `<button type="button" class="bp" data-pick="${k}" style="--c:${F.col}" aria-label="Check in as ${esc(F.name)}">
+      <span class="bp-main"><span class="bp-top"><span>T-Team Air</span><span>Boarding pass</span></span>
+        <span class="bp-name">${esc(F.name)}</span>
+        <span class="bp-av">${F.members.map(m => `<i>${m[0]}</i>`).join('')}<small>${F.members.length} passengers</small></span>
+        <span class="bp-rt"><span><b>MNL</b><small>Manila</small></span><span class="bp-line">${PLANE}</span><span><b>DXB</b><small>Dubai</small></span></span>
+        <span class="bp-cta">Check in as this family <span aria-hidden="true">→</span></span></span>
+      <span class="bp-stub"><span><small>Date</small><b>25 Dec</b></span><span><small>Lands</small><b>${F.land}</b></span><span class="bp-bar" aria-hidden="true"></span></span></button>`;
+  }
+  function picker(FAM, last){
+    return `<div class="pk"><p class="pk-kick">The T-Team Reunion · Dubai 2026</p><h1 class="pk-h">Who’s checking in?</h1>
+      <p class="pk-sub">Choose your family’s boarding pass to check in and fly to Dubai.</p>
+      <div class="bps">${Object.entries(FAM).map(([k, F]) => pass(k, F)).join('')}</div>
+      <p class="pk-back">${last && FAM[last] ? `Welcome back. Last time you checked in as <b>${esc(FAM[last].name)}</b>.` : 'Choose one to continue.'}</p></div>`;
+  }
+  function seats(F){
+    const rows = [29, 30, 31, 32], cols = ['A', 'B', 'C', '', 'D', 'E', 'F'], who = {};
+    F.seats.forEach((s, i) => { if (s) who[s] = F.members[i]; });
+    return `<div class="sm" aria-hidden="true">${rows.map(r => `<div class="sm-r"><span class="sm-n">${r}</span>${cols.map(c => c ? (who[r + c] ? `<span class="sm-s on" style="--d:${F.seats.indexOf(r + c)}">${who[r + c][0]}</span>` : '<span class="sm-s"></span>') : '<span class="sm-a"></span>').join('')}</div>`).join('')}</div>`;
+  }
+  function manifest(F){
+    const rows = F.members.map((m, i) => ({ m, i, s: F.seats[i] })).sort((a, b) => (a.s || 'zz').localeCompare(b.s || 'zz', 'en', { numeric: true }));
+    return `<div class="mf"><div class="mf-hd"><p class="mf-k">Now boarding · Manila</p><h2>${esc(F.name)}</h2><p class="mf-rt">MNL ${PLANE} DXB · Fri 25 Dec · lands ${F.land}</p></div>
+      <div class="mf-body"><ol class="mf-l">${rows.map((x, n) => `<li style="--n:${n}"><span class="mf-s">${x.s || '–'}</span><b>${esc(x.m)}</b><small>${TT.AGE[F.age[x.i]] || ''}</small></li>`).join('')}</ol>${seats(F)}</div></div>`;
+  }
+  function flight(F){
+    return `<div class="fl"><p class="fl-k">In flight</p><h2>Manila to Dubai</h2>
+      <div class="fl-row"><span><b>MNL</b><small>Manila</small></span><span class="fl-track"><span class="fl-fill"></span><span class="fl-plane">${PLANE}</span></span><span><b>DXB</b><small>Dubai</small></span></div>
+      <p class="fl-km"><b data-km>0</b> km across Asia</p></div>`;
+  }
+  function countKm(el, ms){
+    const b = el.querySelector('[data-km]'); if (!b) return; const t0 = performance.now(), N = 6902;
+    const f = t => { const k = Math.min(1, (t - t0) / ms); b.textContent = Math.round(N * (1 - Math.pow(1 - k, 2))).toLocaleString('en-US'); if (k < 1 && b.isConnected) requestAnimationFrame(f); };
+    requestAnimationFrame(f);
+  }
+  function welcome(F){
+    return `<div class="wl"><p class="wl-k">Fri 25 Dec · ${F.land} · DXB</p><h1>Welcome to Dubai</h1><p class="wl-n">${esc(F.short)}</p></div>`;
+  }
+  return { picker, manifest, flight, welcome, countKm, PLANE };
+})();
+
+/* A small schematic of one day's route, projected from the real coordinates. Used by the photo and illustration designs. */
+const Mini = (() => {
+  const lenOf = c => c.reduce((a, p, i) => i ? a + Math.hypot(p[0] - c[i - 1][0], p[1] - c[i - 1][1]) : 0, 0);
+  function frac(i, k){
+    const d = TT.DAYS[i], segs = d.route.filter(s => s.m !== 'fly'), total = segs.reduce((a, s) => a + lenOf(s.c), 0);
+    if (k < 0) return 0; if (k >= d.steps.length - 1) return 1;
+    const at = d.steps[k].at; if (!at) return 1; let acc = 0;
+    for (const s of segs){ acc += lenOf(s.c); const e = s.c[s.c.length - 1]; if (Math.hypot(e[0] - TT.P[at][0], e[1] - TT.P[at][1]) < .02) return acc / total; }
+    return 1;
+  }
+  function svg(i){
+    const d = TT.DAYS[i], segs = d.route.filter(s => s.m !== 'fly'), pts = segs.flatMap(s => s.c);
+    const ids = [...new Set(d.steps.map(s => s.at).filter(Boolean))];
+    ids.forEach(id => pts.push(TT.P[id]));
+    const ky = 1 / Math.cos(25.1 * Math.PI / 180);
+    let x0 = 1e9, x1 = -1e9, y0 = 1e9, y1 = -1e9; pts.forEach(([x, y]) => { x0 = Math.min(x0, x); x1 = Math.max(x1, x); y0 = Math.min(y0, y * ky); y1 = Math.max(y1, y * ky); });
+    const W = 220, H = 130, m = 18, s = Math.min((W - 2 * m) / Math.max(x1 - x0, .01), (H - 2 * m) / Math.max(y1 - y0, .01));
+    const ox = (W - (x1 - x0) * s) / 2, oy = (H - (y1 - y0) * s) / 2;
+    const pj = ([x, y]) => [(ox + (x - x0) * s).toFixed(1), (H - oy - (y * ky - y0) * s).toFixed(1)];
+    const dPath = segs.map(sg => 'M' + sg.c.map(pj).join('L')).join('');
+    const stops = ids.map(id => { const [x, y] = pj(TT.P[id]); return `<circle cx="${x}" cy="${y}" r="3.6" data-id="${id}"/><text x="${x}" y="${(+y - 8).toFixed(1)}" text-anchor="middle" data-id="${id}">${TT.SHORT[id]}</text>`; }).join('');
+    return `<svg viewBox="0 0 ${W} ${H}" aria-hidden="true"><path class="r0" d="${dPath}"/><path class="r1" d="${dPath}" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100"/>${stops}</svg>`;
+  }
+  function set(root, i, k){
+    if (!root) return; const p = root.querySelector('.r1'); if (p) p.style.strokeDashoffset = String(100 - frac(i, k) * 100);
+    const at = k >= 0 ? TT.DAYS[i].steps[k].at : null;
+    root.querySelectorAll('[data-id]').forEach(e => e.classList.toggle('hi', e.dataset.id === at));
+  }
+  return { svg, set, frac };
+})();
+
+/* The combined version: real footage for every stop, carried by one 3D map that flies between them. */
+(() => {
+  const { $, $$, esc, pad, bg, payTag, facts, RM } = Core;
+  const D = TT.DAYS, MK = Core.MapKit;
+  const NARROW = () => matchMedia('(max-width: 760px)').matches;
+  const isV = k => VIDS.has(k);
+  const ICON = {
+    tree: 'M12 2.5l5 6.5h-2.8l4.3 6H5.5l4.3-6H7zM12 15.5V21M9 21h6',
+    car: 'M5 16.5h14M4 16.5v-4l2.2-5.2A1.5 1.5 0 0 1 7.6 6.3h8.8a1.5 1.5 0 0 1 1.4 1l2.2 5.2v4M4 12.5h16M4 16.5v2h3v-2M17 16.5v2h3v-2M7.5 14.5h.01M16.5 14.5h.01',
+    land: 'M2.5 19h19M3.5 15l3 .5 3.5-3L6 6l2-.5 6.5 5 4-1.5a1.5 1.5 0 0 1 1 2.8L7 16.5z',
+    takeoff: 'M2.5 19h19M3 13.5l2.5-.5 3 2.5 3.8-1.6L7.5 7l2-.8 6.5 5.6 3.3-1.6a1.5 1.5 0 0 1 1.3 2.7L6 16z',
+    boat: 'M3 16h18l-2 4H5zM6 16l2-6h8l2 6M11 10V4l5 4h-5', gift: 'M4 11h16v9H4zM3 7h18v4H3zM12 7v13M12 7c-2-4-6-3-5 0M12 7c2-4 6-3 5 0',
+    bag: 'M5 8h14l-1 12H6zM9 8V6a3 3 0 0 1 6 0v2', food: 'M6 3v8a2 2 0 0 0 4 0V3M8 11v10M16 3c-2 0-3 2-3 5s1 4 3 4v9',
+    fountain: 'M12 21V9M12 9c0-3 2-5 4-5M12 9c0-3-2-5-4-5M4 21h16M6 17c2-2 4-2 6 0 2-2 4-2 6 0',
+    swim: 'M3 18c2 1.5 4 1.5 6 0s4-1.5 6 0 4 1.5 6 0M7 14l4-5 3 3 3-2M15 6a1.5 1.5 0 1 0 0-.1',
+    wheel: 'M12 3a8 8 0 1 0 0 16 8 8 0 0 0 0-16zM12 3v16M4 11h16M6.3 5.3l11.4 11.4M17.7 5.3L6.3 16.7M9 21l3-10 3 10',
+    dune: 'M2 18c4-6 8-6 11-2 2-3 5-3 9 2M17 7a2 2 0 1 0 0-.1', beach: 'M3 20h18M12 20V9M12 9c-4 0-7 2-8 4 3-1 5-1 8 0 3-1 5-1 8 0-1-2-4-4-8-4zM18 4l-6 5',
+    sunset: 'M3 18h18M6 18a6 6 0 0 1 12 0M12 6v3M5 10l2 2M19 10l-2 2M8 21h8', glass: 'M7 3h10l-1 8a4 4 0 0 1-8 0zM12 15v6M8 21h8',
+    mountain: 'M2 20l7-12 4 6 3-4 6 10z', fall: 'M4 5h16M7 5v14M11 5v12M15 5v14M4 20c3-1.5 5-1.5 8 0s5 1.5 8 0',
+    yacht: 'M2 16h20l-3 4H5zM5 16l3-6h9l3 6M10 10V5h4', spark: 'M12 2v5M12 17v5M2 12h5M17 12h5M5 5l3.5 3.5M15.5 15.5L19 19M19 5l-3.5 3.5M8.5 15.5L5 19',
+    pin: 'M12 21s-7-6.5-7-12a7 7 0 0 1 14 0c0 5.5-7 12-7 12zM12 11.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z', road: 'M8 3L4 21M16 3l4 18M12 5v2.5M12 10.5v3M12 16.5v3',
+    map: 'M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3zM9 3v15M15 6v15', film: 'M4 5h16v14H4zM8 5v14M16 5v14M4 9h4M4 15h4M16 9h4M16 15h4', play: 'M8 5v14l11-7z'
+  };
+  const icon = (k, c = '') => `<svg class="ic ${c}" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="${ICON[k] || ICON.pin}"/></svg>`;
+  const credit = k => isV(k) ? (FOOT[k] ? `Footage: ${FOOT[k].by} / Artlist` : '') : (CREDITS[k] ? `Photo: ${CREDITS[k].by}, ${CREDITS[k].lic}` : '');
+  const ok = k => isV(k) || CREDITS[k];
+  const media = s => { const v = (s.v || []).filter(ok); return v.length ? v : (s.ph || []).filter(ok); };
+  const HEROS = [['h-palm', 'The Palm and Atlantis from above'], ['v-skyline', 'Business Bay at night'], ['h-fog', 'Burj Khalifa above the morning fog'], ['h-pink', 'Burj Khalifa under a pink sunset'], ['h-blue', 'Downtown at blue hour'], ['h-marina', 'Dubai Marina at night']].filter(([k]) => isV(k));
+  let heroK = HEROS[0] ? HEROS[0][0] : 'h-palm'; if (typeof HERO_PICK !== 'undefined') try { const h = localStorage.getItem('tt-hero'); if (h && HEROS.some(x => x[0] === h)) heroK = h; } catch (e) {}
+  let filmPref = true; try { filmPref = localStorage.getItem('tt-film') !== 'off'; } catch (e) {}
+
+  /* ---------- day widgets: the detail from the first version, checked again ---------- */
+  const flap = (s, w) => s.padEnd(w, ' ').slice(0, w).split('').map(ch => `<span class="fl-t" data-c="${ch === ' ' ? '' : ch}">${ch === ' ' ? '' : ch}</span>`).join('');
+  const stat = (v, l, cnt) => `<div><b${cnt ? ` class="cnt" data-to="${cnt[0]}" data-suf="${cnt[1] || ''}"` : ''}>${v}</b><span>${l}</span></div>`;
+  const line = rows => `<ol class="tl">${rows.map(([t, h, now]) => `<li${now ? ' data-now' : ''}><b>${t}</b><span>${h}</span></li>`).join('')}</ol>`;
+  const W = {
+    arrivals: () => `<div class="w"><p class="w-h">${icon('land')}Arrivals · Dubai International</p>
+      <div class="board" aria-label="Arrivals board">${Object.entries(TT.FAM).map(([k, F]) => `<div class="brow" data-brow="${k}"><span class="sr">${F.land}, ${esc(F.name)}</span>
+        <span class="cells" aria-hidden="true">${flap(F.land.replace(' PM', '').padStart(5, '0').replace(/^0(\d):/, '0$1:'), 5)}</span><span class="cells cw" aria-hidden="true">${flap(F.name.toUpperCase().replace(/[^A-Z ]/g, ' ').replace(/\s+/g, ' '), 18)}</span><span class="cells cs" aria-hidden="true" data-st></span></div>`).join('')}</div>
+      <p class="w-f">Dubai is 4 hours behind the Philippines. An 8:30 PM landing is already 12:30 AM back home.</p></div>`,
+    fountain: () => { const t = []; for (let m = 18 * 60; m <= 23 * 60; m += 30) t.push(m);
+      return `<div class="w"><p class="w-h">${icon('fountain')}Fountain show times · free to watch</p>
+      <div class="chips">${t.map(m => `<span class="tchip" data-m="${m}">${(Math.floor(m / 60) % 12) || 12}:${pad(m % 60)}</span>`).join('')}</div>
+      <div class="stats">${stat('0 m', 'Burj Khalifa', [828, ' m'])}${stat('0 min', 'Between shows', [30, ' min'])}${stat('0 min', 'Each show, about', [5, ' min'])}</div></div>`; },
+    desert: () => `<div class="w"><p class="w-h">${icon('dune')}How the day runs</p>${line([['About 8 AM', 'Pickup from home for the safari'], ['Morning', 'Dunes, sandboarding and camels'], ['About 1 PM', 'Back home to wash off the sand'], ['Afternoon', 'Swim or rest'], ['5:38 PM', 'Sunset'], ['Evening', 'DXB Winter Festival, open 4 PM to midnight'], ['Night', 'Bonding at home']])}</div>`,
+    coast: () => `<div class="w"><p class="w-h">${icon('bag')}Along the coast tonight</p>
+      <div class="stats">${stat('0 m²', 'Of indoor snow at Ski Dubai', [22500, ' m²'])}${stat('0 m', 'Burj Al Arab, beside Madinat', [321, ' m'])}${stat('0 m', 'Ain Dubai at Bluewaters', [250, ' m'])}</div>
+      <p class="w-f">Ski Dubai stays between −1 and 2 °C all year, so it is worth a look even if no one skis.</p></div>`,
+    east: () => `<div class="w"><p class="w-h">${icon('mountain')}Hatta and Khor Fakkan at a glance</p>
+      <div class="stats">${stat('7 to 9', 'Kayak hours at Hatta Dam, AM to PM')}${stat('0 m', 'Length of the Khor Fakkan waterfall', [45, ' m'])}${stat('0', 'Seas in one day: the Gulf and the Gulf of Oman', [2])}</div></div>`,
+    yacht: () => `<div class="w"><p class="w-h">${icon('yacht')}The yacht day</p>${line([['3:00 PM', 'Pickup from home'], ['4:00 PM', 'All aboard at Dubai Marina, beach outfits on'], ['About 5:40 PM', 'Sunset on deck'], ['After dark', 'Change into your night outfit: it gets cold'], ['8:00 PM', 'Back ashore'], ['9:00 PM', 'Home, and the party continues']])}
+      <p class="w-f">Buffet and liquor on board are care of Team Flores. Extra water activities are KKB.</p></div>`,
+    nye: () => `<div class="w"><p class="w-h">${icon('spark')}Countdown to 2027 · midnight, Dubai time</p><div class="nyc" data-nyc>${['Days', 'Hours', 'Minutes', 'Seconds'].map(l => `<div><b>--</b><span>${l}</span></div>`).join('')}</div></div>`,
+    end: () => `<div class="w"><p class="w-h">${icon('takeoff')}The week in numbers</p>
+      <div class="stats">${stat('0', 'Days together', [8])}${stat('0', 'Stops on the map', [D.reduce((a, d) => a + d.steps.length, 0)])}${stat('0', 'New Year', [1])}</div></div>`
+  };
+
+  /* ---------- page ---------- */
+  const dd = i => D[i].date.split(' ')[1], dm = i => D[i].date.split(' ')[2];
+  const heroOf = d => [d.hero, ...d.steps.flatMap(media)].find(k => isV(k) || CREDITS[k]);
+  const tile = (d, i) => `<button type="button" class="tile" data-goto="${i}" style="${bg(heroOf(d) + '-s')}">
+    <span class="tile-n">${dd(i)}<small>${dm(i)}</small></span><span class="tile-t"><small>${esc(d.date)} · ${esc(d.tag)}</small><b>${esc(d.title)}</b>
+    <span class="tile-s">${[...new Set(d.steps.map(s => s.at).filter(Boolean))].map(id => `<i>${esc(TT.SHORT[id])}</i>`).join('')}</span>${d.pay ? payTag(d.pay) : ''}</span></button>`;
+  const thumbs = (i, k, s) => { const m = media(s); return m.length > 1 || (m.length && !isV(m[0])) ? `<div class="th-row">${m.map(x => `<button type="button" class="th" data-th="${x}" data-d="${i}" data-k="${k}" style="${bg(x + '-s')}" aria-label="Show ${isV(x) ? 'clip' : 'photo'}">${isV(x) ? '<i class="th-v">' + icon('play') + '</i>' : ''}</button>`).join('')}</div>` : ''; };
+  const stepCard = (i, s, k) => `<article class="st" data-step data-d="${i}" data-k="${k}"><div class="card">
+      <p class="tm"><span class="ico">${icon(s.i)}</span><b>${esc(s.t)}</b><em>Day ${pad(i + 1)}</em></p><h3>${esc(s.h)}</h3><p>${esc(s.p)}</p>
+      <div class="tags">${s.pays ? s.pays.map(([k, l]) => payTag(k, l)).join('') : payTag(s.pay)}${facts(s.facts)}${s.tba ? `<span class="tba">${esc(s.tba)}</span>` : ''}${s.at ? `<button type="button" class="go" data-peek="${i},${k}">${icon('map')}<span>Show on map</span></button>` : ''}</div>
+      ${thumbs(i, k, s)}</div></article>`;
+  const dayBlock = (d, i) => `<section class="cd" id="day-${i + 1}" aria-label="Day ${i + 1}, ${esc(d.long)}">
+    <article class="st st-day" data-step data-d="${i}" data-k="-1"><div class="card big">
+      <p class="tm"><b>${esc(d.long)}</b><em>${esc(d.tag)}</em></p><h2><span>Day ${pad(i + 1)}</span>${esc(d.title)}</h2><p>${esc(d.sum)}</p>
+      ${d.pay ? `<div class="tags">${payTag(d.pay)}<span class="all">The whole day</span></div>` : ''}
+      ${W[d.widget] ? W[d.widget]() : ''}<p class="note">${icon('spark')}<span>${esc(d.note)}</span></p>
+      <button type="button" class="btn" data-play="${i}">${icon('play')} Play this day</button></div></article>
+    ${d.steps.map((s, k) => stepCard(i, s, k)).join('')}</section>`;
+  const firstFam = TT.FAM.f1;
+
+  $('#app').innerHTML = Core.headerHTML() + `<main>
+    <section class="hero" aria-label="Welcome">
+      <video class="hero-v" muted playsinline loop autoplay preload="auto" poster="${PHOTO(heroK)}" src="${heroK}.mp4"></video><div class="grain"></div><div class="shade"></div>
+      <div class="hero-t"><p class="kick">The T-Team Reunion · 25 December 2026 to 1 January 2027</p>
+        <h1><span class="ln"><span>Eight days</span></span><span class="ln"><span>in Dubai</span></span></h1>
+        <p class="lede">Raising Cane’s on arrival night, the creek and the fountain, a mountain lake in Hatta, red dunes and a winter festival, a yacht at sunset and the Burj Khalifa fireworks on New Year’s Eve.</p>
+        <div class="cnt-box" data-hcount aria-label="Countdown to landing"><p data-hl>Landing in</p><div>${['days', 'hours', 'minutes', 'seconds'].map(u => `<span><b data-hu="${u}">00</b><i>${u}</i></span>`).join('')}</div></div>
+        <div class="hero-b"><a class="btn solid" href="#week">See the week</a><button type="button" class="btn" data-play>${icon('play')} Play the week</button></div>
+        <p class="legend">${payTag('tf')}<span>our treat</span>${payTag('kkb')}<span>everyone pays for their own food</span></p>
+        <p class="lunch">${icon('food')}<span>Lunch buffet at the Flores house, every day</span></p>
+        <p class="lunch">${icon('car')}<span>Transport for all 7 days, care of Team Flores</span></p></div>
+      <ul class="lines" aria-label="Highlights">${[[0, 'Arrival night and Raising Cane’s'], [2, 'Hatta Dam and dinner inside the Khor Fakkan waterfall'], [4, 'Dunes in the morning, DXB Winter Festival at night'], [5, 'Yacht party from 4 to 8 PM'], [6, 'New Year’s Eve buffet and the Burj Khalifa fireworks']].map(([i, t]) => `<li><button type="button" data-goto="${i}"><b>${dd(i)}<small>${dm(i)}</small></b>${esc(t)}</button></li>`).join('')}</ul>
+      ${typeof HERO_PICK !== 'undefined' && HEROS.length > 1 ? `<div class="hpick" role="group" aria-label="Choose the opening clip"><p>Preview only: pick the opening clip</p><div>${HEROS.map(([k, n], j) => `<button type="button" data-hero="${k}" aria-pressed="${k === heroK}" title="${esc(n)}"><b>${j + 1}</b><span>${esc(n)}</span></button>`).join('')}</div></div>` : ''}
+      <div class="cap" id="hcap">${esc(credit(heroK))}</div>
+    </section>
+
+    <section class="sec arrivals" id="arrivals"><div class="wrap arr-grid">
+      <div><p class="sec-k">Friday 25 December · DXB</p><h2 class="sec-h">Landing in Dubai</h2><p class="sec-p">Two flights from Manila, three hours apart. We wait at Arrivals for both, then go to Raising Cane’s together.</p>${Core.arrivalsHTML()}</div>
+      ${W.arrivals()}</div></section>
+
+    <section class="sec week" id="week"><div class="wrap"><p class="sec-k">The week</p><h2 class="sec-h">Eight days at a glance</h2>
+      <p class="sec-p">Tap a day to jump to it. Further down, the map flies to every stop and each one opens into film.</p></div>
+      <div class="tiles" tabindex="0" aria-label="The eight days">${D.map(tile).join('')}</div></section>
+
+    <div class="jwrap" id="journey">
+      <div class="stage" data-l="day" data-z="1">
+        <div id="jmap"></div><div class="tint"></div>
+        <div class="cfw" aria-hidden="true">${[[30, 26, '#ffd36e'], [52, 18, '#ff7aa8'], [70, 30, '#8ee8ff'], [42, 36, '#c6a2ff'], [62, 40, '#ffe9a8']].map(([x, y, c], n) => `<i style="left:${x}%;top:${y}%;--c:${c};animation-delay:${(n * .6).toFixed(1)}s"></i>`).join('')}</div>
+        <div class="film" aria-hidden="true"><div class="fs"></div><div class="fs"></div><div class="grain"></div></div>
+        <div class="shade"></div>
+        <div class="dhd" id="dhd" aria-live="polite"></div>
+        <div class="mini" id="mini" hidden></div>
+        <div class="stools"><button type="button" class="vbtn" data-view aria-pressed="false"></button>
+          <p class="mlegend"><span><i class="lg-d"></i>Drive</span><span><i class="lg-f"></i>Flight</span><span><i class="lg-b"></i>Boat</span></p></div>
+        <div class="crail" aria-hidden="true">${D.map((d, i) => `<span data-r="${i}">${dd(i)}<small>${dm(i)}</small></span>`).join('')}</div>
+        <div class="cap" id="fcap"></div>
+      </div>
+      <div class="jsteps">
+        <section class="cz" data-step data-d="-1" data-k="0" data-zone="start"><div class="card big"><p class="tm"><b>The journey</b><em>25 Dec to 1 Jan</em></p><h2>Every stop, mapped and filmed</h2>
+          <p>Scroll and the map flies to each stop, then the stop opens into film. Use <b>Show on map</b> on any card, or the map button, to stay on the map.</p>
+          <div class="tags">${payTag('tf')}${payTag('kkb')}</div></div></section>
+        ${D.map(dayBlock).join('')}
+        <section class="cz" data-step data-d="-1" data-k="1" data-zone="end"><div class="card big"><p class="tm"><b>The whole week</b><em>${D.reduce((a, d) => a + d.steps.length, 0)} stops</em></p><h2>Every route, together</h2>
+          <p>From the first landing at DXB to the last goodbye. Tap a day to see its route again.</p>
+          <div class="dayb">${D.map((d, i) => `<button type="button" data-goto="${i}"><b>${dd(i)} ${dm(i)}</b>${esc(d.title)}</button>`).join('')}</div></div></section>
+      </div>
+    </div>
+
+    <section class="sec ess-sec" id="essentials"><div class="wrap"><p class="sec-k">Before you fly</p><h2 class="sec-h">Good to know</h2>${Core.essentialsHTML()}${Core.packHTML()}</div></section>
+  </main>
+  <a class="scue" href="#arrivals" aria-label="Keep scrolling"><span class="scue-m" aria-hidden="true"><i></i></span><span class="scue-t">Keep scrolling</span><span class="scue-c" aria-hidden="true"><i></i><i></i></span></a>` + Core.footerHTML();
+
+  /* ---------- hero: countdown boxes and the clip ---------- */
+  function heroCount(){
+    const now = Date.now(), F = TT.FAM[Core.family()] || firstFam, ms = F.t - now, box = $('[data-hcount]'); if (!box) return;
+    if (ms <= 0){ box.innerHTML = `<p>${now < TT.T_END ? 'The T-Team is in Dubai' : 'Until next time'}</p>`; return; }
+    $('[data-hl]').textContent = `${F.short} land in`;
+    const v = [Math.floor(ms / 864e5), Math.floor(ms / 36e5) % 24, Math.floor(ms / 6e4) % 60, Math.floor(ms / 1e3) % 60];
+    ['days', 'hours', 'minutes', 'seconds'].forEach((u, i) => { const b = $(`[data-hu="${u}"]`); const t = pad(v[i]); if (b && b.textContent !== t) b.textContent = t; });
+  }
+  heroCount(); setInterval(heroCount, 1000);
+  /* ---------- scroll cue: enters once, then docks and follows every section ---------- */
+  (() => {
+    const cue = $('.scue'); if (!cue) return;
+    const html = document.documentElement, hero = $('.hero'), ess = $('#essentials');
+    let shown = false, lastSec = -1, nudgeT = 0, raf = 0;
+    const secs = () => $$('.hero, #arrivals, #week, .jsteps [data-step][data-k="-1"], .jsteps [data-zone], #essentials');
+    function update(){
+      raf = 0;
+      if (html.classList.contains('intro-open')) return;
+      const y = scrollY, H = innerHeight;
+      cue.classList.toggle('dock', y > Math.min(hero.offsetHeight * .15, H * .2));
+      const end = ess ? ess.getBoundingClientRect().top < H * .8 : false;
+      /* on short phones, never sit on top of the hero buttons or countdown */
+      const c = cue.getBoundingClientRect(), blocked = innerWidth <= 900 && $$('.hero-b, .cnt-box').some(el => { const r = el.getBoundingClientRect(); return r.bottom > c.top - 10 && r.top < c.bottom + 10; });
+      const vis = !end && !blocked;
+      if (vis && !shown){ shown = true; cue.classList.add('enter'); setTimeout(() => cue.classList.remove('enter'), 3600); }
+      cue.classList.toggle('on', vis);
+      const list = secs(); let cur = 0; list.forEach((el, n) => { if (el.getBoundingClientRect().top < H * .5) cur = n; });
+      if (lastSec >= 0 && cur !== lastSec && !end && !cue.classList.contains('enter')){ cue.classList.remove('nudge'); void cue.offsetWidth; cue.classList.add('nudge'); clearTimeout(nudgeT); nudgeT = setTimeout(() => cue.classList.remove('nudge'), 1500); }
+      lastSec = cur;
+    }
+    const req = () => { if (!raf) raf = requestAnimationFrame(update); };
+    addEventListener('scroll', req, { passive: true }); addEventListener('resize', req);
+    new MutationObserver(() => { if (!html.classList.contains('intro-open')) setTimeout(req, 700); }).observe(html, { attributes: true, attributeFilter: ['class'] });
+    setTimeout(req, 900);
+    cue.addEventListener('click', e => {
+      e.preventDefault(); Core.Player.stop();
+      const H = innerHeight, t = $$('#arrivals, #week, .jsteps [data-step], #essentials').find(el => el.getBoundingClientRect().top > H * .62);
+      if (t) t.scrollIntoView({ behavior: RM ? 'auto' : 'smooth', block: t.matches('[data-step]') ? 'center' : 'start' });
+      else scrollBy({ top: H * .9, behavior: RM ? 'auto' : 'smooth' });
+    });
+  })();
+  const hv = $('.hero-v');
+  new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting){ const p = hv.play(); p && p.catch(() => {}); } else hv.pause(); })).observe($('.hero'));
+  addEventListener('scroll', () => document.documentElement.classList.toggle('scrolled', scrollY > innerHeight * .6), { passive: true });
+  document.addEventListener('click', e => { const b = e.target.closest('[data-hero]'); if (!b) return; heroK = b.dataset.hero; try { localStorage.setItem('tt-hero', heroK); } catch (er) {}
+    hv.poster = PHOTO(heroK); hv.src = `${heroK}.mp4`; const p = hv.play(); p && p.catch(() => {}); $('#hcap').textContent = credit(heroK); $$('[data-hero]').forEach(x => x.setAttribute('aria-pressed', String(x === b))); });
+
+  /* ---------- the arrivals board flips its letters once it is on screen ---------- */
+  function boardStatus(){
+    const now = Date.now();
+    $$('[data-brow]').forEach(r => { const F = TT.FAM[r.dataset.brow], st = now >= F.t ? (now < TT.T_END ? 'LANDED' : 'HOME') : 'EXPECTED', c = r.querySelector('[data-st]');
+      if (c.dataset.v !== st){ c.dataset.v = st; c.innerHTML = flap(st, 8); flip(c); }
+      r.classList.toggle('mine', Core.family() === r.dataset.brow); });
+  }
+  function flip(root){
+    if (RM) return; const A = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789';
+    $$('.fl-t', root).forEach((el, i) => { const target = el.dataset.c; let n = 4 + Math.floor(Math.random() * 9);
+      const go = () => { if (n-- <= 0){ el.textContent = target; return; } el.textContent = A[Math.floor(Math.random() * A.length)]; el.classList.remove('flip'); void el.offsetWidth; el.classList.add('flip'); setTimeout(go, 55 + Math.random() * 30); };
+      setTimeout(go, 200 + (i % 30) * 22); });
+  }
+  boardStatus(); setInterval(boardStatus, 30000);
+  const flipped = new WeakSet();
+  new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting && !flipped.has(e.target)){ flipped.add(e.target); flip(e.target); } }), { threshold: .4 }).observe($('#arrivals .board'));
+
+  /* ---------- counters, the fountain's next show, the New Year countdown ---------- */
+  function counters(root){
+    $$('.cnt', root).forEach(el => { if (el.dataset.done) return; el.dataset.done = 1; const to = +el.dataset.to, suf = el.dataset.suf || '', t0 = performance.now(), dur = 1300;
+      const fmt = n => n.toLocaleString('en-US') + suf;
+      if (RM){ el.textContent = fmt(to); return; }
+      const f = t => { const k = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - k, 3); el.textContent = fmt(Math.round(to * e)); if (k < 1) requestAnimationFrame(f); }; requestAnimationFrame(f); });
+    const b = root.querySelector('.board'); if (b && !flipped.has(b)){ flipped.add(b); flip(b); }
+  }
+  function liveBits(){
+    const now = Date.now(), dt = new Date(now + 4 * 3600e3), mins = dt.getUTCHours() * 60 + dt.getUTCMinutes();
+    const isDay2 = dt.getUTCFullYear() === 2026 && dt.getUTCMonth() === 11 && dt.getUTCDate() === 26;
+    const next = isDay2 ? [...$$('.tchip')].map(c => +c.dataset.m).find(m => m >= mins) : null;
+    $$('.tchip').forEach(c => c.classList.toggle('next', +c.dataset.m === next));
+    const T = Date.UTC(2026, 11, 31, 20, 0), diff = T - now;
+    $$('[data-nyc]').forEach(box => { if (diff <= 0){ box.innerHTML = '<p class="hny">Happy New Year!</p>'; return; }
+      const v = [Math.floor(diff / 864e5), Math.floor(diff / 36e5) % 24, Math.floor(diff / 6e4) % 60, Math.floor(diff / 1e3) % 60];
+      $$('b', box).forEach((b, k) => { b.textContent = pad(v[k]); }); });
+  }
+  liveBits(); setInterval(liveBits, 1000);
+
+  /* ---------- the film: two crossfading slots, opened like an iris from the stop on the map ---------- */
+  const stage = $('.stage'), filmBox = $('.film'), fcap = $('#fcap');
+  const Film = (() => {
+    const slots = $$('.fs', filmBox);
+    const pool = new Map(), order = [];
+    let cur = 0, list = [], li = 0, open = false, cycleT = 0;
+    function vid(key){
+      let v = pool.get(key);
+      if (!v){ v = document.createElement('video'); v.muted = true; v.defaultMuted = true; v.playsInline = true; v.setAttribute('playsinline', ''); v.setAttribute('muted', ''); v.preload = 'auto'; v.src = `${key}.mp4`; v.dataset.k = key;
+        v.addEventListener('playing', () => v.classList.add('ok')); v.addEventListener('error', () => v.classList.remove('ok')); pool.set(key, v); order.push(key); }
+      while (order.length > 7){ const old = order.shift(), ov = pool.get(old); if (ov && !ov.isConnected){ ov.removeAttribute('src'); ov.load(); pool.delete(old); } else if (ov) order.push(old); if (order.length <= 7 || order.every(k => pool.get(k).isConnected)) break; }
+      return v;
+    }
+    function prefetch(keys){ keys.forEach(k => { if (isV(k)) vid(k); else { const im = new Image(); im.src = PHOTO(k); } }); }
+    function load(n, key){
+      const s = slots[n];
+      s.style.backgroundImage = `url(${PHOTO(key)})`; s.classList.toggle('still', !isV(key)); s.classList.remove('kb'); void s.offsetWidth; if (!isV(key)) s.classList.add('kb');
+      [...s.querySelectorAll('video')].forEach(v => { v.pause(); v.onended = null; v.remove(); });
+      clearTimeout(cycleT);
+      if (isV(key)){
+        const v = vid(key); v.loop = list.length < 2; v.onended = list.length > 1 ? next : null;
+        s.appendChild(v); try { v.currentTime = 0; } catch (e) {}
+        if (v.readyState >= 2) v.classList.add('ok');
+        const p = v.play(); p && p.catch(() => {});
+      } else if (list.length > 1) cycleT = setTimeout(next, 6000);
+      fcap.textContent = credit(key);
+      const nx = list[(li + 1) % list.length]; if (list.length > 1 && nx) prefetch([nx]);
+    }
+    function next(){ if (!open || list.length < 2) return; li = (li + 1) % list.length; const n = 1 - cur; load(n, list[li]); slots[n].classList.add('on'); slots[cur].classList.remove('on'); const was = cur; setTimeout(() => { if (!slots[was].classList.contains('on')) slots[was].querySelectorAll('video').forEach(v => v.pause()); }, 1200); cur = n; }
+    function show(keys, x, y){
+      if (!keys.length) return hide();
+      list = keys; li = 0;
+      if (!open){ filmBox.style.setProperty('--cx', Math.round(x) + 'px'); filmBox.style.setProperty('--cy', Math.round(y) + 'px'); }
+      const n = open ? 1 - cur : cur; load(n, keys[0]); slots[n].classList.add('on'); slots[1 - n].classList.remove('on'); cur = n;
+      if (!open){ open = true; filmBox.classList.add('open'); stage.classList.add('filming'); }
+      setTimeout(() => { slots.forEach((sl, i) => { if (!sl.classList.contains('on')) sl.querySelectorAll('video').forEach(v => v.pause()); }); }, 1200);
+    }
+    function hide(){ if (!open) return; open = false; clearTimeout(cycleT); filmBox.classList.remove('open'); stage.classList.remove('filming'); fcap.textContent = ''; setTimeout(() => { if (!open) slots.forEach(sl => sl.querySelectorAll('video').forEach(v => v.pause())); }, 1000); }
+    function origin(x, y){ filmBox.style.setProperty('--cx', Math.round(x) + 'px'); filmBox.style.setProperty('--cy', Math.round(y) + 'px'); }
+    return { show, hide, origin, prefetch, get open(){ return open; } };
+  })();
+  /* warm up the next stops so each one is ready the moment you reach it */
+  function warm(i, k){
+    const keys = [], push = (ii, kk) => { const d = D[ii]; if (!d) return; const s = d.steps[kk]; if (s) keys.push(media(s)[0]); };
+    if (k < 0){ push(i, 0); push(i, 1); } else { push(i, k + 1); if (k + 1 >= D[i].steps.length){ push(i + 1, 0); } }
+    Film.prefetch(keys.filter(Boolean));
+  }
+
+  /* ---------- the map ---------- */
+  const setLight = l => { stage.dataset.l = l; };
+  const camOff = () => NARROW() ? [0, -innerHeight * .14] : [Math.min(innerWidth * .2, 280), 0];
+  let curZone = null, cur = { i: -1, k: -1 }, peek = null, filmTok = 0;
+  Core.whenML(() => MK.init($('#jmap'), {
+    bg: '#0b2a3a', pitch: 60, interactive: false, cards: () => !filmPref || !!peek, light: setLight, maxZoom: 10.6,
+    relief: { 'raster-brightness-max': 1, 'raster-saturation': .05, 'raster-contrast': .06 },
+    glow: '#ffb45e', line: '#fff6e8', beam: '#ffc77a', ghost: '#ffffff', lm: '#dfe3ea', landmarks: LM,
+    labels: [['DUBAI', [55.33, 25.17], 'city'], ['SHARJAH', [55.45, 25.33], 'city'], ['AJMAN', [55.5, 25.42], 'city sm'], ['KHOR FAKKAN', [56.27, 25.36], 'city'], ['HATTA', [56.085, 24.835], 'city sm'], ['FUJAIRAH', [56.3, 25.13], 'city sm'],
+      ['Arabian Gulf', [55.0, 25.42], 'sea'], ['Gulf of Oman', [56.6, 25.05], 'sea'], ['Hajar Mountains', [56.08, 25.08], 'mtn'], ['Palm Jumeirah', [55.13, 25.12], 'sea sm']].map(([n, c, cls]) => ({ n, c, cls })),
+    bearingFor: i => [-20, 26, 58, 16, -34, 24, -12, 0][i] || 0,
+    pad: (w, h) => NARROW() ? { top: h * .2, bottom: h * .46, left: w * .1, right: w * .1 } : { top: h * .18, bottom: h * .12, left: Math.min(w * .42, 560), right: w * .08 },
+    offset: camOff,
+    onReady: () => { if (curZone) zone(curZone); else if (cur.i < 0) MK.overview({ pitch: 58, bearing: -12, zoomAdd: .15 }); }
+  }));
+
+  function zone(z){
+    curZone = z; stage.dataset.fw = '0'; stage.dataset.z = '1'; Film.hide(); peek = null; viewBtn();
+    $('#dhd').innerHTML = ''; $('#mini').hidden = true; $$('.crail span').forEach(s => s.classList.remove('on', 'done'));
+    MK.overview({ pitch: z === 'start' ? 58 : 48, bearing: z === 'start' ? -12 : 10, zoomAdd: .15 }); MK.spin(z === 'start'); setLight(z === 'end' ? 'dusk' : 'day');
+  }
+  function stopPoint(s){ return s.at ? MK.project(s.at) : [stage.clientWidth * (NARROW() ? .5 : .62), stage.clientHeight * (NARROW() ? .34 : .5)]; }
+  function filmFor(i, k, delay){
+    const s = D[i].steps[k], my = ++filmTok, m = media(s);
+    if (!filmPref || peek || !m.length) return;
+    setTimeout(() => { if (my !== filmTok || peek || !filmPref) return; const [x, y] = stopPoint(s); Film.show(m, x, y); }, delay);
+  }
+  Core.steps.focus = .5;
+  Core.steps.onStep((i, k, el) => {
+    if (i < 0){ zone(el.dataset.zone); return; }
+    const d = D[i], newDay = cur.i !== i; curZone = ''; MK.spin(false); stage.dataset.z = '0';
+    if (peek && (peek[0] !== i || peek[1] !== k)) peek = null;
+    cur = { i, k }; viewBtn();
+    if (newDay){ $('#dhd').innerHTML = `<p>Day ${pad(i + 1)} · ${esc(d.long)}</p><b>${esc(d.title)}</b>`; $('#mini').innerHTML = `<p><span>Today’s route</span><span>${[...new Set(d.steps.map(s => s.at).filter(Boolean))].length} stops</span></p>${Mini.svg(i)}`; }
+    $('#mini').hidden = k < 0; Mini.set($('#mini'), i, k);
+    $$('.crail span').forEach(s => { s.classList.toggle('on', +s.dataset.r === i); s.classList.toggle('done', +s.dataset.r < i); });
+    counters(el);
+    const l = k < 0 ? d.steps[0].light : d.steps[k].light; setLight(l);
+    stage.dataset.fw = k >= 0 && d.steps[k] && d.steps[k].fw ? '1' : '0';
+    if (k < 0){ filmTok++; Film.hide(); MK.day(i, { light: l }); warm(i, k); return; }
+    const s = d.steps[k], m = media(s);
+    warm(i, k);
+    if (Film.open && filmPref && !peek && m.length){ filmTok++; MK.step(i, k, { duration: 1600 }); Film.show(m, 0, 0); return; }
+    Film.hide();
+    MK.step(i, k, { duration: 1300 });
+    filmFor(i, k, RM ? 0 : 700);
+  });
+  Core.Player.dwell = 6400;
+
+  /* map or film, per step and for the whole page */
+  function viewBtn(){ const b = $('[data-view]'); const onMap = !filmPref || !!peek; b.innerHTML = onMap ? `${icon('film')}<span>Film view</span>` : `${icon('map')}<span>Map view</span>`; b.setAttribute('aria-pressed', String(onMap)); b.hidden = cur.i < 0 || curZone !== ''; $$('[data-peek]').forEach(x => { const on = peek && x.dataset.peek === peek.join(','); x.classList.toggle('on', !!on); x.querySelector('span').textContent = on ? 'Back to the film' : 'Show on map'; }); }
+  document.addEventListener('click', e => {
+    const v = e.target.closest('[data-view]');
+    if (v){ e.preventDefault(); const onMap = !filmPref || !!peek; filmPref = onMap; peek = null; try { localStorage.setItem('tt-film', filmPref ? 'on' : 'off'); } catch (er) {}
+      viewBtn(); if (cur.i >= 0 && cur.k >= 0){ if (filmPref) filmFor(cur.i, cur.k, 0); else { Film.hide(); MK.step(cur.i, cur.k, { duration: 1200 }); } } return; }
+    const pk = e.target.closest('[data-peek]');
+    if (pk){ e.preventDefault(); Core.Player.stop(); const [i, k] = pk.dataset.peek.split(',').map(Number);
+      if (peek && peek[0] === i && peek[1] === k){ peek = null; viewBtn(); filmPref = true; filmFor(i, k, 0); return; }
+      peek = [i, k]; viewBtn(); filmTok++; Film.hide(); MK.step(i, k, { duration: 1400 });
+      const el = pk.closest('[data-step]'); if (el && Core.steps.el !== el) el.scrollIntoView({ behavior: RM ? 'auto' : 'smooth', block: 'center' }); return; }
+    const th = e.target.closest('[data-th]');
+    if (th){ e.preventDefault(); Core.Player.stop(); const i = +th.dataset.d, k = +th.dataset.k, s = D[i].steps[k], m = media(s), at = m.indexOf(th.dataset.th);
+      peek = null; viewBtn(); filmTok++; const el = th.closest('[data-step]'); if (el && Core.steps.el !== el) el.scrollIntoView({ behavior: RM ? 'auto' : 'smooth', block: 'center' });
+      const [x, y] = stopPoint(s); Film.show([...m.slice(at), ...m.slice(0, at)], x, y); return; }
+  });
+  addEventListener('resize', () => { if (Film.open && cur.i >= 0 && cur.k >= 0){ const s = D[cur.i].steps[cur.k]; const [x, y] = stopPoint(s); Film.origin(x, y); } });
+
+  /* ---------- intro: real footage behind the check-in ---------- */
+  const BGV = (k, extra = '') => `<video class="in-bg in-v ${extra}" muted playsinline autoplay loop preload="auto" poster="${PHOTO(k)}" src="${k}.mp4"></video><div class="in-shade"></div>`;
+  const BGP = k => `<div class="in-bg kb" style="${bg(k)}"></div><div class="in-shade"></div>`;
+  const bgFor = (k, alt) => isV(k) ? BGV(k) : BGP(alt || k);
+  Core.intro({
+    pick: (FAM, last) => bgFor('v-window', 'hero') + IntroKit.picker(FAM, last),
+    stages: [
+      { id: 'board', label: 'Boarding', ms: 6400, html: F => BGP('naia') + `<div class="in-c">${IntroKit.manifest(F)}</div>` },
+      { id: 'fly', label: 'Flight', ms: 6400, html: F => bgFor('v-wing', 'skyline') + `<div class="in-c in-low">${IntroKit.flight(F)}</div>`, enter: el => IntroKit.countKm(el, 5400) },
+      { id: 'land', label: 'Dubai', ms: 4600, html: F => bgFor('v-landing', 'v-skyline') + `<div class="in-c">${IntroKit.welcome(F)}</div>` }
+    ],
+    onClose: () => { scrollTo(0, 0); const p = hv.play(); p && p.catch(() => {}); heroCount(); boardStatus(); }
+  });
+  Core.boot();
+})();
+
+</script>
+</body>
+</html>
