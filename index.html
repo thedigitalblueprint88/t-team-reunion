@@ -551,6 +551,8 @@ const VIDS=new Set(["h-palm", "v-ainnight", "v-bags", "v-burj", "v-burjalarab", 
 const PHOTO=k=>k+'.webp';
 const RELIEF=new URL('relief.webp',location.href).href;
 const LM=new URL('lm.json',location.href).href;
+const SAND={box:[[55.200166, 24.776472], [55.739375, 24.776472], [55.739375, 24.654124], [55.200166, 24.654124]],url:new URL('sand.webp',location.href).href};
+const SAND_ON=(()=>{try{return new URLSearchParams(location.search).get('sand')!=='none'}catch(e){return true}})();
 /* The T-Team Reunion: everything the three designs share. One source for the plan, places, routes and lists. */
 const TT = (() => {
   const P = {
@@ -930,11 +932,24 @@ const Core = (() => {
         Object.keys(TT.NAME).forEach(id => { if (!TT.P[id]) return; const m = document.createElement('div'); m.className = 'mk'; m.innerHTML = `<i></i><span>${esc(TT.SHORT[id])}</span>`; markers[id] = new maplibregl.Marker({ element: m, anchor: 'center' }).setLngLat(TT.P[id]).addTo(map); });
         (o.labels || []).forEach(L => { const e = document.createElement('div'); e.className = 'pl ' + (L.cls || ''); e.textContent = L.n; new maplibregl.Marker({ element: e, anchor: 'center' }).setLngLat(L.c).addTo(map); });
         ok = true; queue.splice(0).forEach(f => f());
+        if (o.sand) sand(o.sand);
         o.onReady && o.onReady();
       });
       new ResizeObserver(() => map && map.resize()).observe(el);
     }
     const later = f => ok ? f() : queue.push(f);
+    /* T-TEAM REUNION 2026 drawn by hand into the desert south of Dubai. The image carries the map's own
+       relief pixels, so it takes the same paint as the relief layer and blends in without a seam. */
+    const RELIEF_P = ['raster-brightness-max', 'raster-brightness-min', 'raster-saturation', 'raster-contrast', 'raster-hue-rotate'];
+    function sandPaint(){ if (!map.getLayer('sand-r')) return; RELIEF_P.forEach(k => { const v = map.getPaintProperty('relief', k); if (v !== undefined) map.setPaintProperty('sand-r', k, v); }); }
+    function sand(on){
+      if (!ok) return later(() => sand(on));
+      if (map.getLayer('sand-r')) map.removeLayer('sand-r'); if (map.getSource('sand-img')) map.removeSource('sand-img');
+      const S = typeof SAND !== 'undefined' ? SAND : null; if (!on || !S) return;
+      map.addSource('sand-img', { type: 'image', url: S.url, coordinates: S.box });
+      map.addLayer({ id: 'sand-r', type: 'raster', source: 'sand-img', paint: Object.assign({ 'raster-fade-duration': 0 }, o.relief || {}) }, map.getLayer('ghost') ? 'ghost' : undefined);
+      sandPaint();
+    }
     function setMarkers(ids, hi){ Object.entries(markers).forEach(([id, m]) => { const e = m.getElement(); e.classList.toggle('on', ids.includes(id)); e.classList.toggle('hi', id === hi); }); }
     function drawDay(i, upTo = 1, animate = true){
       const segs = TT.DAYS[i].route, total = segs.reduce((a, s) => a + lenOf(s.c), 0), target = total * upTo, my = ++tok;
@@ -1007,7 +1022,7 @@ const Core = (() => {
     }
     function clearCards(){ cards.forEach(m => m.remove()); cards = []; }
     const LIGHT = { day: [1, .05, 0], golden: [.92, .1, .06], dusk: [.68, -.1, .1], night: [.42, -.4, .14] };
-    function tint(l){ if (!map || !o.light) return; const v = LIGHT[l] || LIGHT.day; map.setPaintProperty('relief', 'raster-brightness-max', v[0]); map.setPaintProperty('relief', 'raster-saturation', v[1]); o.light(l); }
+    function tint(l){ if (!map || !o.light) return; const v = LIGHT[l] || LIGHT.day; map.setPaintProperty('relief', 'raster-brightness-max', v[0]); map.setPaintProperty('relief', 'raster-saturation', v[1]); sandPaint(); o.light(l); }
     function spin(on){ if (!ok) return later(() => spin(on)); cancelAnimationFrame(spin.a); if (!on || RM) return; const f = () => { map.setBearing(map.getBearing() + .035); spin.a = requestAnimationFrame(f); }; spin.a = requestAnimationFrame(f); }
 
     /* fallback: the same relief as a picture, routes drawn on top */
@@ -1020,7 +1035,7 @@ const Core = (() => {
     }
     function fbDay(i, at){ if (!fb) return; $$('.fb-d', fb).forEach(g => g.style.opacity = i < 0 || +g.dataset.i === i ? 1 : 0); const ids = i < 0 ? Object.keys(TT.NAME) : stopsOf(i); $$('.fb-p', fb).forEach(g => { g.style.opacity = ids.includes(g.dataset.id) ? 1 : 0; g.querySelector('circle').setAttribute('r', g.dataset.id === at ? 10 : 6); }); }
     function project(id){ if (fb){ const W = el.clientWidth, H = el.clientHeight, s = Math.max(W / 1000, H / 826), p = TT.P[id]; if (!p) return [W / 2, H / 2]; const x = (p[0] - 54.55) / 2.3 * 1000, y = (26.25 - p[1]) / 1.9 * 826; return [W / 2 + (x - 500) * s, H / 2 + (y - 413) * s]; } if (!ok || !TT.P[id]) return [el.clientWidth / 2, el.clientHeight / 2]; const q = map.project(TT.P[id]); return [q.x, q.y]; }
-    return { init, day, step: stepTo, overview, spin, project, get ready(){ return ok; }, get map(){ return map; }, get failed(){ return !!fb; } };
+    return { init, day, step: stepTo, overview, spin, project, sand, get ready(){ return ok; }, get map(){ return map; }, get failed(){ return !!fb; } };
   })();
 
   const mlState = (() => { const st = { done: false, q: [] }; const s = document.getElementById('mljs');
@@ -1377,7 +1392,7 @@ const Mini = (() => {
   const camOff = () => NARROW() ? [0, -innerHeight * .14] : [Math.min(innerWidth * .2, 280), 0];
   let curZone = null, cur = { i: -1, k: -1 }, peek = null, filmTok = 0;
   Core.whenML(() => MK.init($('#jmap'), {
-    bg: '#0b2a3a', pitch: 60, interactive: false, cards: () => !filmPref || !!peek, light: setLight, maxZoom: 10.6,
+    bg: '#0b2a3a', pitch: 60, interactive: false, sand: SAND_ON, cards: () => !filmPref || !!peek, light: setLight, maxZoom: 10.6,
     relief: { 'raster-brightness-max': 1, 'raster-saturation': .05, 'raster-contrast': .06 },
     glow: '#ffb45e', line: '#fff6e8', beam: '#ffc77a', ghost: '#ffffff', lm: '#dfe3ea', landmarks: LM,
     labels: [['DUBAI', [55.33, 25.17], 'city'], ['SHARJAH', [55.45, 25.33], 'city'], ['AJMAN', [55.5, 25.42], 'city sm'], ['KHOR FAKKAN', [56.27, 25.36], 'city'], ['HATTA', [56.085, 24.835], 'city sm'], ['FUJAIRAH', [56.3, 25.13], 'city sm'],
