@@ -237,6 +237,24 @@ html.playing .btn-play{background:var(--acc);color:var(--acc-ink)}
 .dnav button{min-width:46px;padding:6px 7px}
 .dnav button b{white-space:nowrap}
 
+/* ---------- Dubai weather badge in the header ---------- */
+.wx{display:flex;align-items:center;gap:8px;flex:none;padding:6px 14px 6px 10px;border-radius:999px;white-space:nowrap;color:var(--ink);
+  background:linear-gradient(135deg,rgba(255,180,94,.26),rgba(255,180,94,.08));border:1px solid rgba(255,180,94,.5);
+  box-shadow:0 0 22px rgba(255,180,94,.16);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+.wx-s{width:22px;height:22px;flex:none;fill:none;stroke:var(--acc);stroke-width:1.8;stroke-linecap:round}
+.wx-s circle{fill:rgba(255,180,94,.35)}
+.wx-r{transform-origin:12px 12px;animation:wx-spin 24s linear infinite}
+@keyframes wx-spin{to{transform:rotate(360deg)}}
+.wx-l{font:650 10.5px/1 var(--f);letter-spacing:.14em;text-transform:uppercase;color:var(--mut)}
+.wx b{font:800 17px/1 var(--f);font-variant-numeric:tabular-nums;letter-spacing:-.01em}
+.wx b i{font-style:normal;font-weight:400;color:var(--mut);margin:0 3px}
+.wx-u{font-size:12px;font-weight:600;color:var(--mut);margin-left:-6px}
+@media (max-width:1640px){.ck-l{display:none}.dnav{gap:4px}.dnav button{min-width:44px;padding:6px 5px}}
+@media (max-width:1500px){.wx-l{display:none}.hdr-in{gap:10px}}
+@media (max-width:560px){.hdr-in{gap:7px}.wx{padding:5px 9px 5px 7px;gap:5px}.wx-s{width:17px;height:17px}.wx b{font-size:13.5px}.wx-u{font-size:11px}.ck-v .ck-u:nth-child(4){display:none}.clock{padding:6px 9px}}
+@media (max-width:380px){.wx-u{display:none}.wx b i{margin:0 2px}}
+@media (prefers-reduced-motion:reduce){.wx-r{animation:none}}
+
 /* VOICE: a family trip told like a travel film, warm and grown-up, with every detail kept
    IDEA: one 3D map of the UAE carries you between stops; at each stop the map opens like an iris into real HD footage
    PICTURE: full-bleed Artlist footage and HD photos, a relief map with routes, beams and landmarks, split-flap arrivals board
@@ -631,7 +649,7 @@ const TT = (() => {
       note: 'Dress code: a beach outfit for the afternoon, then change into a night outfit. It is winter and it gets cold on the water.',
       route: [D(P.home, [55.17, 24.98], [55.15, 25.05], [55.14, 25.072], P.marina), B(P.marina, [55.12, 25.09], [55.1, 25.11], [55.105, 25.14], [55.13, 25.155], P.sea), B(P.sea, [55.16, 25.13], [55.145, 25.1], P.marina), D(P.marina, [55.15, 25.03], [55.168, 24.97], P.home)],
       steps: [
-        { t: '3:00 PM', i: 'yacht', h: 'Pickup, then all aboard', p: 'Pickup from home at 3 PM. The yacht party runs from 4 to 8 PM out of Dubai Marina, with a buffet and liquor on board. Any extra water activities are KKB.', at: 'marina', v: ['v-yachtdeck'], ph: ['yacht'], pays: [['tf', 'Buffet and liquor: care of Team Flores'], ['kkb', 'Extra water activities: KKB']], facts: ['Afternoon: beach outfit'], light: 'golden' },
+        { t: '3:00 PM', i: 'yacht', h: 'Pickup, then all aboard', p: 'Pickup from home at 3 PM. The yacht party runs from 4 to 8 PM out of Dubai Marina, with a buffet and liquor on board, all care of Team Flores. Any extra water activities are KKB.', at: 'marina', v: ['v-yachtdeck'], ph: ['yacht'], pays: [['tf', 'Yacht party: care of Team Flores'], ['kkb', 'Extra water activities: KKB']], facts: ['Buffet and liquor included', 'Afternoon: beach outfit'], light: 'golden' },
         { t: 'About 5:40 PM', i: 'sunset', h: 'Sunset on deck', p: 'The sun sets at about 5:40 PM on 30 December. It is winter and it gets cold on the water after dark, so this is the time to change into your night outfit.', at: 'sea', v: ['v-yachtsun'], ph: ['marinanight'], facts: ['Night: change outfits'], light: 'dusk' },
         { t: '9:00 PM', i: 'glass', h: 'Home, and the party continues', p: 'Back ashore at 8 PM and home to The Pulse Beachfront by 9 PM to keep the drinks going.', at: 'home', v: ['v-cheers'], ph: [], light: 'night' }
       ] },
@@ -837,6 +855,7 @@ const Core = (() => {
     return `<header class="hdr" id="top"><div class="hdr-in">
       <a class="brand" href="#top" aria-label="The T-Team Reunion, back to top"><i>T</i><span>The T-Team Reunion</span></a>
       <div class="clock" data-clock role="timer" aria-live="off"></div>
+      <div class="wx" role="note" aria-label="Dubai weather that week: 20 degrees by day, 13 at night"><svg class="wx-s" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><g class="wx-r"><path d="M12 2.2v2.6M12 19.2v2.6M2.2 12h2.6M19.2 12h2.6M5.1 5.1l1.8 1.8M17.1 17.1l1.8 1.8M5.1 18.9l1.8-1.8M17.1 6.9l1.8-1.8"/></g></svg><span class="wx-l">Dubai</span><b>20°<i>/</i>13°</b><span class="wx-u">C</span></div>
       <nav class="dnav" aria-label="Days">${TT.DAYS.map((d, i) => { const [w, n, m] = d.date.split(' '); return `<button type="button" data-goto="${i}" aria-label="Day ${i + 1}, ${esc(d.long)}"><b>${n} ${m}</b><small>${w}</small></button>`; }).join('')}</nav>
       <div class="who" data-who hidden></div>
       <button type="button" class="btn-play" data-play>Play the week</button>
@@ -848,7 +867,7 @@ const Core = (() => {
   }
   function essentialsHTML(){
     return `<div class="ess-grid">
-      <div class="ess"><p class="k">Weather</p><p class="v">26° / 16°</p><p>Average December high and low in °C. The sea sits around 23°C, and nights on the water feel colder.</p></div>
+      <div class="ess"><p class="k">Weather</p><p class="v">20° / 13°</p><p>Daytime high and night-time low in °C for the week. Nights out and on the water feel colder, so bring a warm layer.</p></div>
       <div class="ess"><p class="k">Time</p><div class="clk"><div><b id="clk-dxb">--:--</b><span>Dubai</span></div><div><b id="clk-ph">--:--</b><span>Philippines</span></div></div><p>Dubai is 4 hours behind home.</p></div>
       <div class="ess"><p class="k">Power</p><p class="v">Type G</p><p>Three-pin, UK-style sockets at 230V. Bring an adapter for Philippine plugs.</p></div>
       <div class="ess"><p class="k">Who pays</p><p class="v pays">${payTag('tf')}${payTag('kkb')}</p><p>Lunch is a buffet at the Flores house every day, and transport for the 7 days is care of Team Flores. KKB is for food. Cards work almost everywhere; keep a little cash for small stalls.</p></div>
@@ -1143,7 +1162,7 @@ const Mini = (() => {
     east: () => `<div class="w"><p class="w-h">${icon('mountain')}Hatta and Khor Fakkan at a glance</p>
       <div class="stats">${stat('7 to 9', 'Kayak hours at Hatta Dam, AM to PM')}${stat('0 m', 'Length of the Khor Fakkan waterfall', [45, ' m'])}${stat('0', 'Seas in one day: the Gulf and the Gulf of Oman', [2])}</div></div>`,
     yacht: () => `<div class="w"><p class="w-h">${icon('yacht')}The yacht day</p>${line([['3:00 PM', 'Pickup from home'], ['4:00 PM', 'All aboard at Dubai Marina, beach outfits on'], ['About 5:40 PM', 'Sunset on deck'], ['After dark', 'Change into your night outfit: it gets cold'], ['8:00 PM', 'Back ashore'], ['9:00 PM', 'Home, and the party continues']])}
-      <p class="w-f">Buffet and liquor on board are care of Team Flores. Extra water activities are KKB.</p></div>`,
+      <p class="w-f">The yacht, buffet and liquor are care of Team Flores. Extra water activities are KKB.</p></div>`,
     nye: () => `<div class="w"><p class="w-h">${icon('spark')}Countdown to 2027 · midnight, Dubai time</p><div class="nyc" data-nyc>${['Days', 'Hours', 'Minutes', 'Seconds'].map(l => `<div><b>--</b><span>${l}</span></div>`).join('')}</div></div>`,
     end: () => `<div class="w"><p class="w-h">${icon('takeoff')}The week in numbers</p>
       <div class="stats">${stat('0', 'Days together', [8])}${stat('0', 'Stops on the map', [D.reduce((a, d) => a + d.steps.length, 0)])}${stat('0', 'New Year', [1])}</div></div>`
